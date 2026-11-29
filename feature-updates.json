@@ -1,25 +1,7 @@
 {
-  "updated": "2026-11-29T07:35:59+00:00",
+  "updated": "2026-11-29T13:23:17+00:00",
   "mode": "source-monitoring",
   "updates": [
-    {
-      "topic": "story",
-      "title": "GTA VI Sparks Relationship Debates: Gaming vs Real-Life Connections - Daily Tribune",
-      "summary": "Headline reported by Daily Tribune: GTA VI Sparks Relationship Debates: Gaming vs Real-Life Connections - Daily Tribune",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMElWYVowdFZtc2FaaC03alpVeFhld1VnRXVHNmdjLW5iQlVvZUs4QmFLdHVlUXRTWnoyVllaWUdtMjA5WE0wOE4xclJrMUF0bkV3RlpHbE9BSVVJeThWOFdheDdyaDRLUEI4M0VIM2xWdXJlZlphODNPbGViRVJrVEQ0OEtSM29zVkstYjdZZlI?oc=5",
-      "source_title": "Daily Tribune: GTA VI Sparks Relationship Debates: Gaming vs Real-Life Connections - Daily Tribune",
-      "published": "2026-11-27"
-    },
-    {
-      "topic": "world",
-      "title": "Rockstar Games has announced that players who didn't pre-order GTA 6 will now be able to g",
-      "summary": "Headline reported by X: Rockstar Games has announced that players who didn't pre-order GTA 6 will now be able to get the Vintage Vice City Pack DLC, which includes cosmetic content themed around 1980s Vice City. However",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hd2NNTUtTUDlqaFpPcDkyOV96NmNHdUhjc0cwMG10cm1oQTQyQXJReTBwdll3cmlGUUZZMDFHRnc3ZFNmRVVNZzFaNmp3UXhUeldyejRSNktMdms2NWdSNkFUUEwxZHM?oc=5",
-      "source_title": "X: Rockstar Games has announced that players who didn't pre-order GTA 6 will now be able to get the Vintage Vice City Pack DLC, which includes cosmetic content themed around 1980s Vice City. However, there's a catch. Instea",
-      "published": "2026-11-23"
-    },
     {
       "topic": "story",
       "title": "Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over ",
@@ -28,6 +10,24 @@
       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2tQczRLWWR4Wng1empGeHBXQWZEWmx6c3JNOGlDSVVWOXRaMGFMLVNKcmEtWnBQMDlCZ3B3dUtvUmJhVVVsQmM4bE1WbEUwVW9lSVcwSUE4ZWh6bmtLRUlQdHBSRHBKMF95bmxoUm8wV01FUGluUXZ2ODhtMmxRYnlRRmp3T0JGTUl6dVZHY2tFbEhuMVB2T0lJa3pYb0drcmc?oc=5",
       "source_title": "PCMag: Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over - PCMag",
       "published": "2026-11-23"
+    },
+    {
+      "topic": "technology",
+      "title": "Performance support - Rockstar Games",
+      "summary": "Headline reported by Rockstar Games: Performance support - Rockstar Games",
+      "status": "official",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHZJUDNfczNuZTA5R1NFdTRTVXJzUjZJcTVtVHZUTzZIR0tkODFnSWhBZEcwQ040d3Azbk1wMFNZdWFLdlRpV0ZOWEhSQWNkdkhldnV1cF9PUVktM2R1Y0JLSmtCMldKLW5VdUVXMUwxYXMwZEhnTmw0TzRaZEExa2tBeDg5aHV2dnc?oc=5",
+      "source_title": "Rockstar Games: Performance support - Rockstar Games",
+      "published": "2026-11-22"
+    },
+    {
+      "topic": "story",
+      "title": "How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
+      "summary": "Headline reported by PlayDayOne: How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbmQ5SmVHZXRzVF9PaEhYLUR2SlBaVlBrNm1lWGVzWnJYQWlIdldRNVhwdUpyU0J0dEw4cVJDM0NfTXIteXd2YXp0WHRFVnAwajMwWXlXcDJRMnQ4NGpDOEEwVjdHQTlTeERUQWt6Rk1ldGt5RUE?oc=5",
+      "source_title": "PlayDayOne: How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
+      "published": "2026-11-20"
     },
     {
       "topic": "story",
@@ -39,6 +39,24 @@
       "published": "2026-11-20"
     },
     {
+      "topic": "world",
+      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "summary": "Headline reported by IndulgExpress: GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamJWU2d4ckpIUnJ1M1pZTnpWWDRQTjhsdFA0NDYwQnNrd0NmekdtVVg3OTM0Vkp2UUZUQXg1WGpZSEdEUVpyejNSLVZiQ3V5VmkxU3NsOHdlQ1oyLUZ0VjFYUGxCT1NKTDFvR1pwZHV3b1AtZ3RYenVpV3EtMzVLaGNPMTk2elhLVkk2enZEWTQ2cGRFc3J0UkdsX2dSeUJTRkJmWkV0MndEOUtOZUpzZkwzUm9sWkZBcDBUUnhIV3E4bl850gHSAUFVX3lxTE5rWWt0YUtMT0h0eXcybmFtUTV3VXY0QldwSlJrZTVYc1JLSWs4UFZhUWw5ZU5GY0FpZFFzNU1CQmZ2MEdSTW1nVHFILWcyZUVlNVFKNmNGQTZtTlZuWE90VUc0eTZrWkRmdWNYQTM3QXNJYl8zdFdONmJBek9YbUpXMzBqTG5pMk8tQ3dHTVl0QkhsY2FJM0ZucDZHUE1QZ1BBblFZQ3daVUJyUEQzZGdzZ0lkbkFhOEV1UUc4QnJmVnVjWmhpZDdZQm1WWFpDanR3dw?oc=5",
+      "source_title": "IndulgExpress: GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "published": "2026-11-20"
+    },
+    {
+      "topic": "story",
+      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum ",
+      "summary": "Headline reported by GAMINGbible: GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
+      "source_title": "GAMINGbible: GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "published": "2026-11-19"
+    },
+    {
       "topic": "story",
       "title": "GTA 6 Links Jason’s Home Repairs to His Relationship With Lucia - cwibc.co.id",
       "summary": "Headline reported by cwibc.co.id: GTA 6 Links Jason’s Home Repairs to His Relationship With Lucia - cwibc.co.id",
@@ -46,6 +64,15 @@
       "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pcWJqOFdld2pwaGZCXzNGeng5NlhyRVJiZTE5OTRvQjlWZjJxbUFaeDlaOC1qY25SNUhKVC04TE9RUkZKWU1Zcm54TFBsdm5KT0NycUMtOUhYSnJSNFE?oc=5",
       "source_title": "cwibc.co.id: GTA 6 Links Jason’s Home Repairs to His Relationship With Lucia - cwibc.co.id",
       "published": "2026-11-19"
+    },
+    {
+      "topic": "world",
+      "title": "Congratulations to Rockstar Games on the incredible reviews for Grand Theft Auto VI from m",
+      "summary": "Headline reported by X: Congratulations to Rockstar Games on the incredible reviews for Grand Theft Auto VI from media around the world. Reviewers have spent the past three weeks playing the game for their reviews and c",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLNnVCU2lVTVNyNnB3dS1KZmVfNFNmT1lZLTUtbDBqaktTZF96V2pORU9sMkxxQU9taVV6Sm9NVEE3REw2Y3dSSVpKdTNLaVdtT3FOanFXZktjU0pOTmJ5b2Nvc0E?oc=5",
+      "source_title": "X: Congratulations to Rockstar Games on the incredible reviews for Grand Theft Auto VI from media around the world. Reviewers have spent the past three weeks playing the game for their reviews and consideration for nominati",
+      "published": "2026-11-18"
     },
     {
       "topic": "activities",
@@ -57,40 +84,44 @@
       "published": "2026-11-18"
     },
     {
-      "topic": "story",
-      "title": "Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about lo",
-      "summary": "Headline reported by Facebook: Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about love and relationships, their joy and heartache, and the work required to make them successful,” writes Yus",
+      "topic": "world",
+      "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - Ko",
+      "summary": "Headline reported by KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1RpMVhzZFFjVFZESk9rckozQ2hOVUJSd2xoSTQ0dDhlVnZFSlBRLTFGbVB0SDYyNjVqQ1k2eDZUXy04U3pzNmt0aEFUcjhyeXFEWV8tZ0xreWdEbTN5eXFYUk9KcFIwa0cyNXk1bW83c3BrOXl3M1B4RUJkLWp0N3hoblFPYjk5SjM0QTV2bVVQRGM2SFZxS3VnQlBKY29zQUNLN2JISV9GaTZDRHByRXdEQjJFcWdSVWcycU9TQTV3YVVKVzB0ZWJMSGF5ZDE0cEJn?oc=5",
-      "source_title": "Facebook: Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about love and relationships, their joy and heartache, and the work required to make them successful,” writes Yussef Cole. It’s also a New",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGdTMlQyOWpEODZwLWZiMnMxZFBpaDJ6Qm1YQ2RwWlhsejg0UzJINXdfQVJCNjl1aGt1anJXeFdqNGxWdldabWQ0ckc1R1JuSkYzWkkxU3BwczRFa0Zkbk80SGFiTGsxazJtN2dQdUJTSFZ5UjM4ZDJSd2Z0YUk5MzhOaldUY293eGs0aUxNN2NQWHlTTDZVWklVRVlkQnZmNE12cWE4bW9nYkw1UFJCQzB6cGxfVDJZRG04QzJtWk91Zw?oc=5",
+      "source_title": "KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "published": "2026-11-18"
+    },
+    {
+      "topic": "world",
+      "title": "Grand Theft Auto 6 review - the most believable and unbelievable video game world ever mad",
+      "summary": "Headline reported by Eurogamer.net: Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85djhnTjZXcmo2NG11UVN5V1FTTUhBS3ZKMm9DLXJfbFgzdUpCTkQ5eHBkRVhXOFFITzZaSk1fUXFETHRpVFFJS2RHc18tR2VHUnpsZjJOOF9yLUYzSjFrTg?oc=5",
+      "source_title": "Eurogamer.net: Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
+      "published": "2026-11-18"
+    },
+    {
+      "topic": "world",
+      "title": "Grand Theft Auto VI is now officially only two weeks away. Today, enjoy a stunning look at",
+      "summary": "Headline reported by X: Grand Theft Auto VI is now officially only two weeks away. Today, enjoy a stunning look at Vice City and beyond with a collection of new screenshots on the official site: https://t.co/nX2McNaJNE ",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fX3pwVHFDYnpLaG9CNWx1MGEycVczaXBsZVN4bUR1VEtJSWdKZHdTX2dvWERRcHB2UnFxRlpfc2ppVHptMUY0NWdlQldqc2gtdmViVnE3TF9wbzNHVldRSE1sWk8?oc=5",
+      "source_title": "X: Grand Theft Auto VI is now officially only two weeks away. Today, enjoy a stunning look at Vice City and beyond with a collection of new screenshots on the official site: https://t.co/nX2McNaJNE See you in Leonida on Nov",
+      "published": "2026-11-05"
     }
   ],
   "sources": [
     {
-      "title": "ROCKSTAR'S NEXT GAME LEAKED? WITCHER 4 AIMS AT GTA6 & MORE - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqSmVBNWxRYmRkUHpCT0d2a3hJUEtpOVBZc0JNN25VMVdWV25Ra3kwS1YxVkEyamRHdnNsRVJYbTVmYXJQNnFQVnRqcE1waVoxXzJhRW1n?oc=5",
+      "title": "GTA 6 - Rockstar FINALLY Responds About Backlash and So Much More... - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4czZTNEFtVjh2T1VBYVNKdkRJOWU2WC1NNzlhZnBfTzJMbVhKUjhwQmcyeXNVcUJua2hPNVdXM1pYTXRhSXN0c3piVTQ4MFpfVjV4Z3Fn?oc=5",
       "publisher": "YouTube",
-      "published": "2026-11-27",
+      "published": "2026-11-28",
       "discovery": "Rockstar YouTube"
     },
     {
       "title": "GTA 6 Walkthrough Gameplay Part 10 - SLAM DUNK (GRAND THEFT AUTO 6) - YouTube",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Jb0h4X1l5eF9ZTmxhaUZyaW5JTGtaXzBkbXhJR1RyeTBQMnFNZW1vWWpvMkU3MWxWazY5WElOSmhKUnVaVW50NVZmcmhIemlKc19NbmNR?oc=5",
-      "publisher": "YouTube",
-      "published": "2026-11-27",
-      "discovery": "Rockstar YouTube"
-    },
-    {
-      "title": "Aksun - Official Launch Trailer - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WcFlYUW80WGFmTjQ2NUpWZkctVGlXZk5GQ2c5ZlE0Znh4SlhJR0FEcUw4SkllUlhoRkxkQ0JsZmJkTmZTX3NWZWtNMVNSZHR4eThRM2ZR?oc=5",
-      "publisher": "YouTube",
-      "published": "2026-11-27",
-      "discovery": "Rockstar YouTube"
-    },
-    {
-      "title": "I Was Wrong About GTA 6 - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByaGJZcjh6dnkxTXJ6bFF4Wmp6c293Z1JHX1Z2eVlNX2VvODYxemRuQ2diZk84ZV9KUXgwYXpienBpRFpyS1RHaHE3UDMyVExUUXZGdmdB?oc=5",
       "publisher": "YouTube",
       "published": "2026-11-27",
       "discovery": "Rockstar YouTube"
@@ -103,18 +134,11 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA VI Sparks Relationship Debates: Gaming vs Real-Life Connections - Daily Tribune",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMElWYVowdFZtc2FaaC03alpVeFhld1VnRXVHNmdjLW5iQlVvZUs4QmFLdHVlUXRTWnoyVllaWUdtMjA5WE0wOE4xclJrMUF0bkV3RlpHbE9BSVVJeThWOFdheDdyaDRLUEI4M0VIM2xWdXJlZlphODNPbGViRVJrVEQ0OEtSM29zVkstYjdZZlI?oc=5",
-      "publisher": "Daily Tribune",
-      "published": "2026-11-27",
-      "discovery": "Jason and Lucia"
-    },
-    {
-      "title": "According to the Publisher License Agreement that Take-Two signed with Xbox in 2026, there is a parity clause. It states that, for hardware feature updates that are available on competing platform versions of a game, the",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0ZTFjVEdmQmFVbk0zOU9OYWJKY1diUlNNZ014OFdxTnVoWG1Tak00RzI5R29OR3JHc21GckhEaC1ZREZFbW41cFNWMHVBaXpFeE1UdDFCX1QySXNheXo3ZGtwMkQ?oc=5",
-      "publisher": "X",
-      "published": "2026-11-25",
-      "discovery": "Rockstar social"
+      "title": "GTA 6 - Official Main Theme Music (Full Version) - YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDek9hZ1RJNTNaWTdiSUtMdG5INXk5d2lndjRpMy1vSHk3aE4xYjdYRkdPTUwtUHVlZzZtNzRHOTFBMzVvdDFDbWo3Ni1wRTlGbFJVdldB?oc=5",
+      "publisher": "YouTube",
+      "published": "2026-11-26",
+      "discovery": "Rockstar YouTube"
     },
     {
       "title": "Grand Theft Auto VI official trading cards, coming soon from @PaniniAmerica and @RockstarGames. - X",
@@ -131,22 +155,8 @@
       "discovery": "Rockstar official"
     },
     {
-      "title": "Grand Theft Auto VI: The Album (Deluxe Edition) - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMy1WQ21GcGpGQTlTblpRemlIb2pJZ2RBdlhNRFBqYVlMenJwWEVNb0ZPVG4tTFJwUjBBXzE0Y1BhdzJJMl9LUjZoREt2N29WSlhmU1RVS3haTVg0WDJKOW1kdEJCdHlnZnNHVUdfdWZHNG1iR05XdUxrS3R6a01pMks2NkhvZFhLTmNxcUtFSHEyS0RYYlA2d2RWSDhvV0xiaEFwUVh5QTdEQQ?oc=5",
-      "publisher": "Rockstar Games",
-      "published": "2026-11-23",
-      "discovery": "Rockstar official"
-    },
-    {
       "title": "A new update is now available for Grand Theft Auto VI on PS5 and XBOX Series X|S. https://t.co/9LtwqRptFz - X",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VWk9PMUs4ZEJILUltSmNwQ2xLSzU2UURVYkVMRE5BTTVpX01WdjdQWUwxcmd2b0VhR3hMWEt1aUdkQWZOR2U2M3dKUXQ5b2NXYUhHZTkyaHJMUjZFaVhPQXhtWTFLOGc?oc=5",
-      "publisher": "X",
-      "published": "2026-11-23",
-      "discovery": "Rockstar social"
-    },
-    {
-      "title": "Rockstar Games has announced that players who didn't pre-order GTA 6 will now be able to get the Vintage Vice City Pack DLC, which includes cosmetic content themed around 1980s Vice City. However, there's a catch. Instea",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hd2NNTUtTUDlqaFpPcDkyOV96NmNHdUhjc0cwMG10cm1oQTQyQXJReTBwdll3cmlGUUZZMDFHRnc3ZFNmRVVNZzFaNmp3UXhUeldyejRSNktMdms2NWdSNkFUUEwxZHM?oc=5",
       "publisher": "X",
       "published": "2026-11-23",
       "discovery": "Rockstar social"
@@ -166,6 +176,13 @@
       "discovery": "Jason and Lucia"
     },
     {
+      "title": "Performance support - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHZJUDNfczNuZTA5R1NFdTRTVXJzUjZJcTVtVHZUTzZIR0tkODFnSWhBZEcwQ040d3Azbk1wMFNZdWFLdlRpV0ZOWEhSQWNkdkhldnV1cF9PUVktM2R1Y0JLSmtCMldKLW5VdUVXMUwxYXMwZEhnTmw0TzRaZEExa2tBeDg5aHV2dnc?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-11-22",
+      "discovery": "Rockstar official"
+    },
+    {
       "title": "GTA 6 debuts at 99 on Metacritic, tying Ocarina of Time’s all-time record - GamesHub",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDluQ2FoX1ZoMFhZWi1RT0JaVnR0eUstMDZSRVIwRGF4WEFqWGNocEhlNFFzWU1PMFBQMmJwS0NPbjBNUkNUY1lGbDcwSC1jVUN2Vy1paTRsMVBHQ2RqQ2ppUU4xQU1TUFpDVmVQNWdsUW9aTl8yblJ6cEZPd25XRVE0OUctcF81VnNaZ2FhRVN1bU0?oc=5",
       "publisher": "GamesHub",
@@ -173,9 +190,30 @@
       "discovery": "Gaming reports"
     },
     {
+      "title": "GTA 6 Is Finally Here and Lives Up to the Hype: First Reactions and Discoveries - ADV - IGN Nordic",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOHZXNEo1MWVTYno1RVBucmtkYVdCcmRJUUxUcVlWZk1SZFRDT0pVRVZKWkNsVWZ6WGl4dGtHLVFGMk9KWnBfZXo2LS1VM016THFneEQyWGNLNVlGdkxKZlR2M0xDel94NnNPRWNsYmU4TG5zcGRaUnl3NlBYbFNUX0R1VnUwdFdUUnFaYVIyclB3N2ZJZ3BFTVRUeTlwd1JuMGp5X2dBNTV0UVBtdDl2ZndvVjByQWN3YWlUbjRoMXM3dXFqVFVaVWVibEY?oc=5",
+      "publisher": "IGN Nordic",
+      "published": "2026-11-20",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbmQ5SmVHZXRzVF9PaEhYLUR2SlBaVlBrNm1lWGVzWnJYQWlIdldRNVhwdUpyU0J0dEw4cVJDM0NfTXIteXd2YXp0WHRFVnAwajMwWXlXcDJRMnQ4NGpDOEEwVjdHQTlTeERUQWt6Rk1ldGt5RUE?oc=5",
+      "publisher": "PlayDayOne",
+      "published": "2026-11-20",
+      "discovery": "Jason and Lucia"
+    },
+    {
       "title": "GTA 6 Sex, Nudity and Relationships: The Complete Guide - GTA BOOM",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkhVR0JSckVvcjNIWEo5b0VhaWV2MTU1aHl4WFE5Zkh0RzVyeEZaRnNiUmJYTGpaVXhXbWhJRlVFbWZHRk5zZWNOLWJmQ0hSc3RUcmdYNGpkV0Z1OWhHeDE4MlY5aVhaU1pDeXVydm9vUXk3LVh4VHdNc2oxY2dWM3J5VkhTN3lYcnc?oc=5",
       "publisher": "GTA BOOM",
+      "published": "2026-11-20",
+      "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamJWU2d4ckpIUnJ1M1pZTnpWWDRQTjhsdFA0NDYwQnNrd0NmekdtVVg3OTM0Vkp2UUZUQXg1WGpZSEdEUVpyejNSLVZiQ3V5VmkxU3NsOHdlQ1oyLUZ0VjFYUGxCT1NKTDFvR1pwZHV3b1AtZ3RYenVpV3EtMzVLaGNPMTk2elhLVkk2enZEWTQ2cGRFc3J0UkdsX2dSeUJTRkJmWkV0MndEOUtOZUpzZkwzUm9sWkZBcDBUUnhIV3E4bl850gHSAUFVX3lxTE5rWWt0YUtMT0h0eXcybmFtUTV3VXY0QldwSlJrZTVYc1JLSWs4UFZhUWw5ZU5GY0FpZFFzNU1CQmZ2MEdSTW1nVHFILWcyZUVlNVFKNmNGQTZtTlZuWE90VUc0eTZrWkRmdWNYQTM3QXNJYl8zdFdONmJBek9YbUpXMzBqTG5pMk8tQ3dHTVl0QkhsY2FJM0ZucDZHUE1QZ1BBblFZQ3daVUJyUEQzZGdzZ0lkbkFhOEV1UUc4QnJmVnVjWmhpZDdZQm1WWFpDanR3dw?oc=5",
+      "publisher": "IndulgExpress",
       "published": "2026-11-20",
       "discovery": "Jason and Lucia"
     },
@@ -201,6 +239,13 @@
       "discovery": "Rockstar social"
     },
     {
+      "title": "Rockstar Games has announced GTA+ Benefits on #GTAVI https://t.co/hpJQqP6bM1 - X",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rUWJPV25vX1pQZms5YnVYZlBMVDd4UXhqRkpuQ1lMU0ktNEJpak54ZGNzMmVJZy11QmJkZUVVZDg0V3JMaVNWRldibVRHRjVheFdYR3pPYlFudTZTT3c?oc=5",
+      "publisher": "X",
+      "published": "2026-11-19",
+      "discovery": "Rockstar social"
+    },
+    {
       "title": "'Grand Theft Auto 6' Receives Near-Universal Acclaim From Critics, Scores 99 on Metacritic - The Hollywood Reporter India",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVWxUakNIUjNtM2dfZ29MNjUxa3FfUm5nSXQyLVRsYzhsV05uMU44Y3ZhMzdneEZvQTZvLWx4U2hNdTFVRm1NcUdUTUNidjYwRmpHaVo3YnJEbnhwSXQ0RFlYa1VreXBtT2hVMWE2SW0yX2l0QlVzTTI2Ql83TnhIYzgydXVXYlQwZGhxMklBMWdoc3U1Q05Pdi1RN1dMS1YxLUZoQUlIQXhvaXItYnpNdWdPT3ltbFlvX1lLcUxKZXk2Tm9xRlljdlFQcGhzV2pJSzNmY296M2d6alnSAegBQVVfeXFMTUU2VGNCX0NVZmQ4b2QxdE1WcE5oRzQzcjZ4dXRFSEJob1dRWFItVTlHS3RneXdXcER3a2VoMWNwMzliOXI0V3RLbGZBdmFHdnJHS0hlMWtfdXNZMWNIOTRaWFZ0Mm9NYlNuNXRqbjVUNjBZOEJjV0t6blFnVGRMQWNtd3J5LUdDTk1iSUtEM2JRdjluNjNqeFJZTHNYd2JvZ2JLWVpCdW1fTFltNFBURnE0bjNtZWt2VFZic1FCNVhMVlkzaHNtU0dBUC14UnBlY21xcFRGOFJsVnFQeDA2cUdSa0tYMWd1Sg?oc=5",
       "publisher": "The Hollywood Reporter India",
@@ -208,9 +253,9 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA VI: 5 Things Players Love and 5 Complaints They Have With Rockstar's Biggest Game Yet - Smartprix",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVVRTXBaNDgzYkQzeUsydHh0SXhjcTZiQXNmbmV1TENpNmxHVjZiUmhFU241ZmVwcTJoNTVrbnlRdlhuM1BkX2hpYTkxVGRqN1NpenNDS2tURzFnMkNWSURURWlOaXQxYmtQcUhFTWRONm9BbEQ2bWRydTBkQjB0SmhHU09DRUpJZjFiYlJ4ajhHMzZHaDR4ZGpjWWhJM0lZcU9FeXZMN1g1TngyWDlrNkRRaExBdE92VE9IMQ?oc=5",
-      "publisher": "Smartprix",
+      "title": "The 13-year wait is over! GTA 6 achieved a record score on its first day. - Haberler.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSy1HamZRaFIteXByUnZGaTdPR0xNSmVZS3BoX0QwZUNUQS1TQUhYdUUtamlENVJSWjlSdUh6em1DLUpmUEdoajVjT2UtNjU1Rm0zbmZJei14ODFkNjI0WnBJWks3RUpyM2Y1ekV3MFZFSFk3ZlNobVR1akI2emZhWVhuWERWUFVx?oc=5",
+      "publisher": "Haberler.com",
       "published": "2026-11-19",
       "discovery": "Gaming reports"
     },
@@ -218,6 +263,20 @@
       "title": "In GTA 6, the Ultimate Male Fantasy Is Being a Good Boyfriend - Newsweek",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc1BjcFNZNFRXUW1nNDlZaTMxaVJoa2RNQjZiTE96b0pBOWMtMFNCSlptUkx0MjMzeV84WUU2WVZTSjAtR2pNM0lxSjJ4X1lSM3IwLVc4R0JrS2p0SVVPWlp6TGltLXRsaGw2ZW96bm55Z1Y1RTVMLTJhM2pmOGs0dU1YVlRreUJIVVc2UmE5dTZiLURjM3c5eXdR?oc=5",
       "publisher": "Newsweek",
+      "published": "2026-11-19",
+      "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "'GTA 6' Is Triggering Men Who Are Learning How To Have A Girlfriend - Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEN0R2RNU21qV2liQ0lZQkwyRUhQTXVDQmk1emtiblY3NWtCQktGcUJCaGpnanBJYm1yZHRIUmtzWUF5eWNmNUoweDBoLTJodC1maWFxY080ckVGY1JZanRCeVJ5bTFpXy11ZTBXbE5zZVRsXzZQclQ4U1hYRFRteFFDQjJLYU0?oc=5",
+      "publisher": "Polygon.com",
+      "published": "2026-11-19",
+      "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
+      "publisher": "GAMINGbible",
       "published": "2026-11-19",
       "discovery": "Jason and Lucia"
     },
@@ -236,8 +295,8 @@
       "discovery": "Rockstar official"
     },
     {
-      "title": "SET TIMES FOR GRAND THEFT AUTO VI: THE FESTIVAL Doors open at 4:00 p.m. and The Store at Mana Wynwood will be stocked with special GTAVI gear: https://t.co/XRlfYFOk0H As a thank you to Miami, all proceeds from ticket sal",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TTEdabVBWQmt5cjF0VEIwVllQTXhodzlXQUM5cVhqUm9DTFVyWFU3MGszM25JTW4zMlZ6N0JNRkJOVDkzRUFBcjRtU1VlTkFVN3owY0ZFajFEM3UxUHJha3BaR2o?oc=5",
+      "title": "Congratulations to Rockstar Games on the incredible reviews for Grand Theft Auto VI from media around the world. Reviewers have spent the past three weeks playing the game for their reviews and consideration for nominati",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLNnVCU2lVTVNyNnB3dS1KZmVfNFNmT1lZLTUtbDBqaktTZF96V2pORU9sMkxxQU9taVV6Sm9NVEE3REw2Y3dSSVpKdTNLaVdtT3FOanFXZktjU0pOTmJ5b2Nvc0E?oc=5",
       "publisher": "X",
       "published": "2026-11-18",
       "discovery": "Rockstar social"
@@ -257,25 +316,11 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "Ocarina of Time remake takes Switch 2’s sales-speed crown, Eurogamer reports - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UY2NSMk84TjVjZHFoYzJOOVJ6NWdWOFREQU5HNHpRZm8zTDE1dTJhZUxCakswVTRSTGtNekpSQVpHcDlmWFo4?oc=5",
-      "publisher": "Digg",
+      "title": "'GTA 6' Sets Metacritic All-Time Record As First Reviews Finally Detail Rockstar's Masterpiece - MovieWeb",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Yb3FVNWN2N196NkxpN2ZXNDB0Xzl1MlJkS0EzRm5udmlZOEhkbU1UdTROeGh5NmUzZHRSejYyM3NaSWo2dGprM0EwZXVyOVMtdXpGRQ?oc=5",
+      "publisher": "MovieWeb",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
-    },
-    {
-      "title": "GTA 6 Reviews Roundup: Here's What Critics Say About Rockstar's Masterpiece - Windows Report",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IdGxmekRab2FqWVR2bkhvbzUtaHFkUHZlTEhscW0yYktxSV93LTdJaTIzTlMxbThFRFh5RmNoaHU2blp4OUZTQ29iWnRBWFZpWDBXQXNSSzFPdy1Y?oc=5",
-      "publisher": "Windows Report",
-      "published": "2026-11-18",
-      "discovery": "Gaming reports"
-    },
-    {
-      "title": "Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about love and relationships, their joy and heartache, and the work required to make them successful,” writes Yussef Cole. It’s also a New",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1RpMVhzZFFjVFZESk9rckozQ2hOVUJSd2xoSTQ0dDhlVnZFSlBRLTFGbVB0SDYyNjVqQ1k2eDZUXy04U3pzNmt0aEFUcjhyeXFEWV8tZ0xreWdEbTN5eXFYUk9KcFIwa0cyNXk1bW83c3BrOXl3M1B4RUJkLWp0N3hoblFPYjk5SjM0QTV2bVVQRGM2SFZxS3VnQlBKY29zQUNLN2JISV9GaTZDRHByRXdEQjJFcWdSVWcycU9TQTV3YVVKVzB0ZWJMSGF5ZDE0cEJn?oc=5",
-      "publisher": "Facebook",
-      "published": "2026-11-18",
-      "discovery": "Jason and Lucia"
     }
   ],
   "notice": "Free automatic headline monitoring, not AI fact-checking. Summaries repeat source headlines; read original articles before treating a claim as confirmed."
