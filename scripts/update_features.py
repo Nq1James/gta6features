@@ -13,12 +13,21 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 OUTPUT=ROOT/"feature-updates.json"
 QUERIES=[
- ("Rockstar official","Grand Theft Auto VI site:rockstargames.com"),
- ("Rockstar YouTube","GTA VI Rockstar Games official trailer site:youtube.com"),
- ("Rockstar social","GTA VI Rockstar Games announcement site:x.com OR site:twitter.com"),
+ ("Rockstar site search","Grand Theft Auto VI site:rockstargames.com"),
  ("Gaming reports",'"GTA 6" gameplay features Rockstar IGN GameSpot Eurogamer'),
  ("Jason and Lucia",'"GTA VI" Lucia Jason relationship gameplay'),
 ]
+GAME_TITLE=re.compile(r"\b(?:GTA|Grand Theft Auto)\s*[- ]?\s*(?:VI|6)\b",re.I)
+PLATFORM_PUBLISHERS={"youtube","x","twitter","x formerly twitter","x (formerly twitter)"}
+def rockstar_url(url):
+    try:
+        parsed=urllib.parse.urlsplit(url or "")
+        host=parsed.hostname or ""
+        return parsed.scheme=="https" and (host=="rockstargames.com" or host.endswith(".rockstargames.com"))
+    except ValueError:
+        return False
+def relevant(item):
+    return bool(GAME_TITLE.search(item["title"])) and item["publisher"].casefold() not in PLATFORM_PUBLISHERS
 TOPIC_PATTERNS=[
  ("story",r"lucia|jason|romance|relationship|story|characters|plot|narrative"),
  ("police",r"police|wanted|cop|arrest|crime system"),
@@ -43,25 +52,30 @@ def gather():
         for item in root.findall(".//item")[:12]:
             title=html.unescape(item.findtext("title","")).strip()
             link=item.findtext("link","").strip()
-            publisher=item.findtext("source","").strip() or label
-            if not title or not link.startswith("https://"):continue
+            source=item.find("source")
+            publisher=(source.text or "").strip() if source is not None else ""
+            publisher_url=source.get("url","") if source is not None else ""
+            publisher=publisher or "Unknown publisher"
+            if not link.startswith("https://") or not relevant({"title":title,"publisher":publisher}):continue
             try:
                 date=email.utils.parsedate_to_datetime(item.findtext("pubDate","")).astimezone(dt.timezone.utc)
                 if date<dt.datetime.now(dt.timezone.utc)-dt.timedelta(days=45):continue
             except Exception:continue
             key=re.sub(r"[^a-z0-9]","",title.lower())[:110]
             found[key]={"title":title[:220],"url":link,"publisher":publisher,"published":date.date().isoformat(),"discovery":label}
+            if rockstar_url(publisher_url):found[key]["publisher_url"]=publisher_url
     return sorted(found.values(),key=lambda x:x["published"],reverse=True)[:45]
 def classify(items):
     result=[]
     for item in items:
+        if not relevant(item):continue
         title=item["title"]
         topic=next((topic for topic,pattern in TOPIC_PATTERNS if re.search(pattern,title,re.I)),None)
         if not topic:continue
         # Only quote the headline, not a fabricated gameplay description.
         publisher=item["publisher"]
-        status="official" if publisher.lower()=="rockstar games" else "reported"
-        if re.search(r"rumor|rumour|leak|theory|speculat|might|could|alleged",title,re.I):
+        status="official" if publisher.casefold()=="rockstar games" and (rockstar_url(item.get("publisher_url")) or rockstar_url(item.get("url"))) else "reported"
+        if re.search(r"\b(?:rumou?rs?|leaks?|leaked|theor(?:y|ies)|speculat\w*|might|could|alleged)\b",title,re.I):
             status="unverified"
         result.append({"topic":topic,"title":title[:90],
             "summary":"Headline reported by "+publisher+": "+title[:195],
