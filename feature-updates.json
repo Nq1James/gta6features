@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:57:45+00:00",
+  "updated": "2026-11-30T13:43:40+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -30,6 +30,15 @@
       "published": "2026-11-20"
     },
     {
+      "topic": "world",
+      "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "summary": "Headline reported by Oyun Günlüğü: Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhaczEyQ0Viem9jME1tWUMwNkt0RG1wcTNmZ2FadHRlN3FkVVItNjl6c3ZqOGc4aGk4TlFJYnVmWTFFOE13ajgzay1uZU93SGR1SzBFYjUydDQ4Wl9qU1BxOHU1Wm9DazRMaW9yNmc0TXVJeTYxakdRVEthQmRMVHJEeGFsbk5KOHBKb3JyaFR5bHVZaHdmR3A4TQ?oc=5",
+      "source_title": "Oyun Günlüğü: Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "published": "2026-11-19"
+    },
+    {
       "topic": "story",
       "title": "GTA 6 Links Jason’s Home Repairs to His Relationship With Lucia - cwibc.co.id",
       "summary": "Headline reported by cwibc.co.id: GTA 6 Links Jason’s Home Repairs to His Relationship With Lucia - cwibc.co.id",
@@ -57,15 +66,6 @@
       "published": "2026-11-18"
     },
     {
-      "topic": "world",
-      "title": "Grand Theft Auto 6 review - the most believable and unbelievable video game world ever mad",
-      "summary": "Headline reported by Eurogamer.net: Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85djhnTjZXcmo2NG11UVN5V1FTTUhBS3ZKMm9DLXJfbFgzdUpCTkQ5eHBkRVhXOFFITzZaSk1fUXFETHRpVFFJS2RHc18tR2VHUnpsZjJOOF9yLUYzSjFrTg?oc=5",
-      "source_title": "Eurogamer.net: Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
-      "published": "2026-11-18"
-    },
-    {
       "topic": "story",
       "title": "Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about lo",
       "summary": "Headline reported by Facebook: Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about love and relationships, their joy and heartache, and the work required to make them successful,” writes Yus",
@@ -76,6 +76,14 @@
     }
   ],
   "sources": [
+    {
+      "title": "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S) - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3ltQkl4bXA2RjJlR05fa0Q0OWJkYU1tR0hJVjdyT0NwaEhJa1lhMzMtTjNjME5qZG5zWjRHcjY2SmZoWldNWjA5R3oteDVRQUlFS04xeGJFb0dRUlNBeEdYdGVab19GZThKbTF5TlRMbEo1S2JpZWlZZjhuVVhmMDlfc2d2VUlGSnZjbjdUNThkdDU3VjBhQ0VrWlktUlVRcTFEeC1sUnVDRlpiaFFxSkd3RzI1blRiZGt6MUlYX01Fems?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-11-30",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://support.rockstargames.com"
+    },
     {
       "title": "GTA 6: 99 Metascore vs 5.6 User Score on Metacritic - shattered.io",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYTViamQzR3VvNFhxTkxjekJGX1ZadTV2eERqREJVaTJLblEtcFpDeHRvNl9WcjJGNEVKODVZYXpOWHc2d3Y0QnliclFTV0I5d1R4eTg0QjdmaFVrbzN4dVpHWlI4Q2I0Y3ZmTWpLeno5VmJZUm1fTQ?oc=5",
@@ -90,6 +98,14 @@
       "published": "2026-11-23",
       "discovery": "Rockstar site search",
       "publisher_url": "https://support.rockstargames.com"
+    },
+    {
+      "title": "Grand Theft Auto VI: The Album (Deluxe Edition) - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMy1WQ21GcGpGQTlTblpRemlIb2pJZ2RBdlhNRFBqYVlMenJwWEVNb0ZPVG4tTFJwUjBBXzE0Y1BhdzJJMl9LUjZoREt2N29WSlhmU1RVS3haTVg0WDJKOW1kdEJCdHlnZnNHVUdfdWZHNG1iR05XdUxrS3R6a01pMks2NkhvZFhLTmNxcUtFSHEyS0RYYlA2d2RWSDhvV0xiaEFwUVh5QTdEQQ?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-11-23",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://www.rockstargames.com"
     },
     {
       "title": "Grand Theft Auto VI - Rockstar Games",
@@ -146,6 +162,13 @@
       "title": "The 13-year wait is over! GTA 6 achieved a record score on its first day. - Haberler.com",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSy1HamZRaFIteXByUnZGaTdPR0xNSmVZS3BoX0QwZUNUQS1TQUhYdUUtamlENVJSWjlSdUh6em1DLUpmUEdoajVjT2UtNjU1Rm0zbmZJei14ODFkNjI0WnBJWks3RUpyM2Y1ekV3MFZFSFk3ZlNobVR1akI2emZhWVhuWERWUFVx?oc=5",
       "publisher": "Haberler.com",
+      "published": "2026-11-19",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhaczEyQ0Viem9jME1tWUMwNkt0RG1wcTNmZ2FadHRlN3FkVVItNjl6c3ZqOGc4aGk4TlFJYnVmWTFFOE13ajgzay1uZU93SGR1SzBFYjUydDQ4Wl9qU1BxOHU1Wm9DazRMaW9yNmc0TXVJeTYxakdRVEthQmRMVHJEeGFsbk5KOHBKb3JyaFR5bHVZaHdmR3A4TQ?oc=5",
+      "publisher": "Oyun Günlüğü",
       "published": "2026-11-19",
       "discovery": "Gaming reports"
     },
@@ -214,26 +237,11 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85djhnTjZXcmo2NG11UVN5V1FTTUhBS3ZKMm9DLXJfbFgzdUpCTkQ5eHBkRVhXOFFITzZaSk1fUXFETHRpVFFJS2RHc18tR2VHUnpsZjJOOF9yLUYzSjFrTg?oc=5",
-      "publisher": "Eurogamer.net",
-      "published": "2026-11-18",
-      "discovery": "Gaming reports"
-    },
-    {
       "title": "Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about love and relationships, their joy and heartache, and the work required to make them successful,” writes Yussef Cole. It’s also a New",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1RpMVhzZFFjVFZESk9rckozQ2hOVUJSd2xoSTQ0dDhlVnZFSlBRLTFGbVB0SDYyNjVqQ1k2eDZUXy04U3pzNmt0aEFUcjhyeXFEWV8tZ0xreWdEbTN5eXFYUk9KcFIwa0cyNXk1bW83c3BrOXl3M1B4RUJkLWp0N3hoblFPYjk5SjM0QTV2bVVQRGM2SFZxS3VnQlBKY29zQUNLN2JISV9GaTZDRHByRXdEQjJFcWdSVWcycU9TQTV3YVVKVzB0ZWJMSGF5ZDE0cEJn?oc=5",
       "publisher": "Facebook",
       "published": "2026-11-18",
       "discovery": "Jason and Lucia"
-    },
-    {
-      "title": "Game Activation for Grand Theft Auto VI - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcjNFd2piNWdwTTlQWC1DMmpwdmpqRzJ5ZHo1ZzBwX3RMb0pubHloRTJpWDBWdUh0TzFrbUNRSWQtNUtmQ0V2SmZ3T1AtRjNUbnkwQ3Z2eTRKV0VGekxsTl9VREpkOFVyUnBkc2ZDWWUteVN4Y0RRSG5mMW9qdEs0S1EzRlZoNWtPd1R1Wm1KanljWUVhcWpJQV83OEtiOV90bjVySVE0aFg?oc=5",
-      "publisher": "Rockstar Games",
-      "published": "2026-11-10",
-      "discovery": "Rockstar site search",
-      "publisher_url": "https://support.rockstargames.com"
     },
     {
       "title": "Issues installing Grand Theft Auto VI - Rockstar Games",
