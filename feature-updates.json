@@ -1,7 +1,16 @@
 {
-  "updated": "2026-11-29T19:15:42+00:00",
+  "updated": "2026-11-30T01:44:07+00:00",
   "mode": "source-monitoring",
   "updates": [
+    {
+      "topic": "story",
+      "title": "GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
+      "summary": "Headline reported by nss g-club: GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFgyVVRVZEpjNGxNU0FvYXQtN0lNd1RTZnY5Q05HR0VMaEpORUZtcEo1VF9DRlA2TXcycUFmRzRCQWxCcU13YWprdGdES1pWekNZc0dValFtaFJVYlA5VTJGdlZtSzVTWTkwcUgxM2dtbnpla2hGUFMtRmN0RnB5LTFKaEtCVTc0eHAyWkxEY3hmZldzak9zS2pDYzB4LTg?oc=5",
+      "source_title": "nss g-club: GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
+      "published": "2026-11-26"
+    },
     {
       "topic": "story",
       "title": "Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over ",
@@ -57,12 +66,11 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "Claiming Ultimate Edition bonuses in Grand Theft Auto VI - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdTFfWVJ1X0x3VlNCR0o3OUM3YVJveDZGdjUyV0Vfb3B2Z1lmNlFiZHB3amMwUVAxUERYT1EzaGFhc2VhR3o2RnNDMm90RWNEQlROcFJ2dE9HWFJ6dkU2aUlDNjBOOU9XQS1VZ2tTeU1uallVMDBLLVdYZ1l4WGhhVlZ5WDAxdEJmQ243aU5wYnhEQlZuWUtpclRmTVJWZUxSWDBRVDNRdk42TVNmRjliY1ZGMkhlVWJob3d4OWlFcw?oc=5",
-      "publisher": "Rockstar Games",
-      "published": "2026-11-24",
-      "discovery": "Rockstar site search",
-      "publisher_url": "https://support.rockstargames.com"
+      "title": "GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFgyVVRVZEpjNGxNU0FvYXQtN0lNd1RTZnY5Q05HR0VMaEpORUZtcEo1VF9DRlA2TXcycUFmRzRCQWxCcU13YWprdGdES1pWekNZc0dValFtaFJVYlA5VTJGdlZtSzVTWTkwcUgxM2dtbnpla2hGUFMtRmN0RnB5LTFKaEtCVTc0eHAyWkxEY3hmZldzak9zS2pDYzB4LTg?oc=5",
+      "publisher": "nss g-club",
+      "published": "2026-11-26",
+      "discovery": "Jason and Lucia"
     },
     {
       "title": "Grand Theft Auto VI Launch Updates (PS5 / XBOX Series X|S) - Rockstar Games",
@@ -124,13 +132,6 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "In GTA 6, the Ultimate Male Fantasy Is Being a Good Boyfriend - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc1BjcFNZNFRXUW1nNDlZaTMxaVJoa2RNQjZiTE96b0pBOWMtMFNCSlptUkx0MjMzeV84WUU2WVZTSjAtR2pNM0lxSjJ4X1lSM3IwLVc4R0JrS2p0SVVPWlp6TGltLXRsaGw2ZW96bm55Z1Y1RTVMLTJhM2pmOGs0dU1YVlRreUJIVVc2UmE5dTZiLURjM3c5eXdR?oc=5",
-      "publisher": "Newsweek",
-      "published": "2026-11-19",
-      "discovery": "Jason and Lucia"
-    },
-    {
       "title": "GTA 6 Links Jason’s Home Repairs to His Relationship With Lucia - cwibc.co.id",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pcWJqOFdld2pwaGZCXzNGeng5NlhyRVJiZTE5OTRvQjlWZjJxbUFaeDlaOC1qY25SNUhKVC04TE9RUkZKWU1Zcm54TFBsdm5KT0NycUMtOUhYSnJSNFE?oc=5",
       "publisher": "cwibc.co.id",
@@ -156,6 +157,13 @@
       "title": "GTA 6 Review Roundup – Grand Theft Auto VI Is Now The Highest Rated Game Of All Time - VICE",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTdm0tWGYyUDNaTm9fYXp6QjNGN2s4UmhtMTBXZ0RROU13T2IydkZpWjYxb2lsREE1Yk91cWxjRDUxaG1xR09oQjMzRDlWUkZfZkxLcjF4S0lGdDlQSlNZTi1iaw?oc=5",
       "publisher": "VICE",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA 6 Reviews Roundup: Here's What Critics Say About Rockstar's Masterpiece - Windows Report",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IdGxmekRab2FqWVR2bkhvbzUtaHFkUHZlTEhscW0yYktxSV93LTdJaTIzTlMxbThFRFh5RmNoaHU2blp4OUZTQ29iWnRBWFZpWDBXQXNSSzFPdy1Y?oc=5",
+      "publisher": "Windows Report",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
     },
