@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-01T14:26:58+00:00",
+  "updated": "2026-12-01T20:24:45+00:00",
   "mode": "source-monitoring",
   "updates": [
-    {
-      "topic": "story",
-      "title": "GTA VI Sparks Relationship Debates: Gaming vs Real-Life Connections - Daily Tribune",
-      "summary": "Headline reported by Daily Tribune: GTA VI Sparks Relationship Debates: Gaming vs Real-Life Connections - Daily Tribune",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMElWYVowdFZtc2FaaC03alpVeFhld1VnRXVHNmdjLW5iQlVvZUs4QmFLdHVlUXRTWnoyVllaWUdtMjA5WE0wOE4xclJrMUF0bkV3RlpHbE9BSVVJeThWOFdheDdyaDRLUEI4M0VIM2xWdXJlZlphODNPbGViRVJrVEQ0OEtSM29zVkstYjdZZlI?oc=5",
-      "source_title": "Daily Tribune: GTA VI Sparks Relationship Debates: Gaming vs Real-Life Connections - Daily Tribune",
-      "published": "2026-11-27"
-    },
     {
       "topic": "story",
       "title": "Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over ",
@@ -22,12 +13,48 @@
     },
     {
       "topic": "story",
-      "title": "GTA 6 Sex, Nudity and Relationships: The Complete Guide - GTA BOOM",
-      "summary": "Headline reported by GTA BOOM: GTA 6 Sex, Nudity and Relationships: The Complete Guide - GTA BOOM",
+      "title": "GTA 6 It’s a Date guide: one drink at the Courtyard Bar for a Jason and Lucia relationship",
+      "summary": "Headline reported by eGamers.io: GTA 6 It’s a Date guide: one drink at the Courtyard Bar for a Jason and Lucia relationship boost - eGamers.io",
       "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkhVR0JSckVvcjNIWEo5b0VhaWV2MTU1aHl4WFE5Zkh0RzVyeEZaRnNiUmJYTGpaVXhXbWhJRlVFbWZHRk5zZWNOLWJmQ0hSc3RUcmdYNGpkV0Z1OWhHeDE4MlY5aVhaU1pDeXVydm9vUXk3LVh4VHdNc2oxY2dWM3J5VkhTN3lYcnc?oc=5",
-      "source_title": "GTA BOOM: GTA 6 Sex, Nudity and Relationships: The Complete Guide - GTA BOOM",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYktoVmpaMzhZQndGc0JxUXREeGpZVWNzMi04bDNPdGpDM1FxUy1wWGNKTW9BUmQ0OEZPN2hjV0FwZzVldEpYRl9Bb095MGJQcVBoOHZoNGx3S1k2elhxVWpSRjlmN25kMWwtMzZONkxVaTF1ZTFiUXFCV1FFWGZ4SnlaaGV5QkhrS1hDaXlDeTNkdDVPSEZXc2h4UktpM3R2aDBaWURmRDBxd0FXbVdhN2ozYmY?oc=5",
+      "source_title": "eGamers.io: GTA 6 It’s a Date guide: one drink at the Courtyard Bar for a Jason and Lucia relationship boost - eGamers.io",
+      "published": "2026-11-22"
+    },
+    {
+      "topic": "story",
+      "title": "How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
+      "summary": "Headline reported by PlayDayOne: How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbmQ5SmVHZXRzVF9PaEhYLUR2SlBaVlBrNm1lWGVzWnJYQWlIdldRNVhwdUpyU0J0dEw4cVJDM0NfTXIteXd2YXp0WHRFVnAwajMwWXlXcDJRMnQ4NGpDOEEwVjdHQTlTeERUQWt6Rk1ldGt5RUE?oc=5",
+      "source_title": "PlayDayOne: How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
       "published": "2026-11-20"
+    },
+    {
+      "topic": "world",
+      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "summary": "Headline reported by IndulgExpress: GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamJWU2d4ckpIUnJ1M1pZTnpWWDRQTjhsdFA0NDYwQnNrd0NmekdtVVg3OTM0Vkp2UUZUQXg1WGpZSEdEUVpyejNSLVZiQ3V5VmkxU3NsOHdlQ1oyLUZ0VjFYUGxCT1NKTDFvR1pwZHV3b1AtZ3RYenVpV3EtMzVLaGNPMTk2elhLVkk2enZEWTQ2cGRFc3J0UkdsX2dSeUJTRkJmWkV0MndEOUtOZUpzZkwzUm9sWkZBcDBUUnhIV3E4bl850gHSAUFVX3lxTE5rWWt0YUtMT0h0eXcybmFtUTV3VXY0QldwSlJrZTVYc1JLSWs4UFZhUWw5ZU5GY0FpZFFzNU1CQmZ2MEdSTW1nVHFILWcyZUVlNVFKNmNGQTZtTlZuWE90VUc0eTZrWkRmdWNYQTM3QXNJYl8zdFdONmJBek9YbUpXMzBqTG5pMk8tQ3dHTVl0QkhsY2FJM0ZucDZHUE1QZ1BBblFZQ3daVUJyUEQzZGdzZ0lkbkFhOEV1UUc4QnJmVnVjWmhpZDdZQm1WWFpDanR3dw?oc=5",
+      "source_title": "IndulgExpress: GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "published": "2026-11-20"
+    },
+    {
+      "topic": "world",
+      "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "summary": "Headline reported by Oyun Günlüğü: Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhaczEyQ0Viem9jME1tWUMwNkt0RG1wcTNmZ2FadHRlN3FkVVItNjl6c3ZqOGc4aGk4TlFJYnVmWTFFOE13ajgzay1uZU93SGR1SzBFYjUydDQ4Wl9qU1BxOHU1Wm9DazRMaW9yNmc0TXVJeTYxakdRVEthQmRMVHJEeGFsbk5KOHBKb3JyaFR5bHVZaHdmR3A4TQ?oc=5",
+      "source_title": "Oyun Günlüğü: Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "published": "2026-11-19"
+    },
+    {
+      "topic": "story",
+      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum ",
+      "summary": "Headline reported by GAMINGbible: GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
+      "source_title": "GAMINGbible: GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "published": "2026-11-19"
     },
     {
       "topic": "story",
@@ -48,12 +75,12 @@
       "published": "2026-11-18"
     },
     {
-      "topic": "story",
-      "title": "Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about lo",
-      "summary": "Headline reported by Facebook: Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about love and relationships, their joy and heartache, and the work required to make them successful,” writes Yus",
+      "topic": "world",
+      "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - Ko",
+      "summary": "Headline reported by KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1RpMVhzZFFjVFZESk9rckozQ2hOVUJSd2xoSTQ0dDhlVnZFSlBRLTFGbVB0SDYyNjVqQ1k2eDZUXy04U3pzNmt0aEFUcjhyeXFEWV8tZ0xreWdEbTN5eXFYUk9KcFIwa0cyNXk1bW83c3BrOXl3M1B4RUJkLWp0N3hoblFPYjk5SjM0QTV2bVVQRGM2SFZxS3VnQlBKY29zQUNLN2JISV9GaTZDRHByRXdEQjJFcWdSVWcycU9TQTV3YVVKVzB0ZWJMSGF5ZDE0cEJn?oc=5",
-      "source_title": "Facebook: Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about love and relationships, their joy and heartache, and the work required to make them successful,” writes Yussef Cole. It’s also a New",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHlUdEJLendPUjJ2MGJSMGdCeG9ONUN4Z1pONWZFRnJaM0w0Wmh3ZjFybWFfU3ExdFdqWkl6ZlhwTTQwRmdLSUU3NnVxSlNITnVEa0p5UUcxVE5mcjhGbzNLYnFUd2cya0RPMXF3OWlUbkN0TTdBdnRkdnZhTll3YzZ4LTJlWnVQSjAybzBiN3lMUnRoOE9PbzhiZTczRmhSdnlzY0Q4YnhNN1VwdGdPdDBhd3NyYjVHc19WVG50OWNWWVE?oc=5",
+      "source_title": "KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "published": "2026-11-18"
     }
   ],
@@ -70,15 +97,8 @@
       "title": "GTA 6: 99 Metascore vs 5.6 User Score on Metacritic - shattered.io",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYTViamQzR3VvNFhxTkxjekJGX1ZadTV2eERqREJVaTJLblEtcFpDeHRvNl9WcjJGNEVKODVZYXpOWHc2d3Y0QnliclFTV0I5d1R4eTg0QjdmaFVrbzN4dVpHWlI4Q2I0Y3ZmTWpLeno5VmJZUm1fTQ?oc=5",
       "publisher": "shattered.io",
-      "published": "2026-11-27",
+      "published": "2026-11-25",
       "discovery": "Gaming reports"
-    },
-    {
-      "title": "GTA VI Sparks Relationship Debates: Gaming vs Real-Life Connections - Daily Tribune",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMElWYVowdFZtc2FaaC03alpVeFhld1VnRXVHNmdjLW5iQlVvZUs4QmFLdHVlUXRTWnoyVllaWUdtMjA5WE0wOE4xclJrMUF0bkV3RlpHbE9BSVVJeThWOFdheDdyaDRLUEI4M0VIM2xWdXJlZlphODNPbGViRVJrVEQ0OEtSM29zVkstYjdZZlI?oc=5",
-      "publisher": "Daily Tribune",
-      "published": "2026-11-27",
-      "discovery": "Jason and Lucia"
     },
     {
       "title": "Grand Theft Auto VI Launch Updates (PS5 / XBOX Series X|S) - Rockstar Games",
@@ -104,6 +124,13 @@
       "discovery": "Jason and Lucia"
     },
     {
+      "title": "GTA 6 It’s a Date guide: one drink at the Courtyard Bar for a Jason and Lucia relationship boost - eGamers.io",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYktoVmpaMzhZQndGc0JxUXREeGpZVWNzMi04bDNPdGpDM1FxUy1wWGNKTW9BUmQ0OEZPN2hjV0FwZzVldEpYRl9Bb095MGJQcVBoOHZoNGx3S1k2elhxVWpSRjlmN25kMWwtMzZONkxVaTF1ZTFiUXFCV1FFWGZ4SnlaaGV5QkhrS1hDaXlDeTNkdDVPSEZXc2h4UktpM3R2aDBaWURmRDBxd0FXbVdhN2ozYmY?oc=5",
+      "publisher": "eGamers.io",
+      "published": "2026-11-22",
+      "discovery": "Jason and Lucia"
+    },
+    {
       "title": "GTA 6 debuts at 99 on Metacritic, tying Ocarina of Time’s all-time record - GamesHub",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDluQ2FoX1ZoMFhZWi1RT0JaVnR0eUstMDZSRVIwRGF4WEFqWGNocEhlNFFzWU1PMFBQMmJwS0NPbjBNUkNUY1lGbDcwSC1jVUN2Vy1paTRsMVBHQ2RqQ2ppUU4xQU1TUFpDVmVQNWdsUW9aTl8yblJ6cEZPd25XRVE0OUctcF81VnNaZ2FhRVN1bU0?oc=5",
       "publisher": "GamesHub",
@@ -111,9 +138,16 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA 6 Sex, Nudity and Relationships: The Complete Guide - GTA BOOM",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkhVR0JSckVvcjNIWEo5b0VhaWV2MTU1aHl4WFE5Zkh0RzVyeEZaRnNiUmJYTGpaVXhXbWhJRlVFbWZHRk5zZWNOLWJmQ0hSc3RUcmdYNGpkV0Z1OWhHeDE4MlY5aVhaU1pDeXVydm9vUXk3LVh4VHdNc2oxY2dWM3J5VkhTN3lYcnc?oc=5",
-      "publisher": "GTA BOOM",
+      "title": "How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbmQ5SmVHZXRzVF9PaEhYLUR2SlBaVlBrNm1lWGVzWnJYQWlIdldRNVhwdUpyU0J0dEw4cVJDM0NfTXIteXd2YXp0WHRFVnAwajMwWXlXcDJRMnQ4NGpDOEEwVjdHQTlTeERUQWt6Rk1ldGt5RUE?oc=5",
+      "publisher": "PlayDayOne",
+      "published": "2026-11-20",
+      "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamJWU2d4ckpIUnJ1M1pZTnpWWDRQTjhsdFA0NDYwQnNrd0NmekdtVVg3OTM0Vkp2UUZUQXg1WGpZSEdEUVpyejNSLVZiQ3V5VmkxU3NsOHdlQ1oyLUZ0VjFYUGxCT1NKTDFvR1pwZHV3b1AtZ3RYenVpV3EtMzVLaGNPMTk2elhLVkk2enZEWTQ2cGRFc3J0UkdsX2dSeUJTRkJmWkV0MndEOUtOZUpzZkwzUm9sWkZBcDBUUnhIV3E4bl850gHSAUFVX3lxTE5rWWt0YUtMT0h0eXcybmFtUTV3VXY0QldwSlJrZTVYc1JLSWs4UFZhUWw5ZU5GY0FpZFFzNU1CQmZ2MEdSTW1nVHFILWcyZUVlNVFKNmNGQTZtTlZuWE90VUc0eTZrWkRmdWNYQTM3QXNJYl8zdFdONmJBek9YbUpXMzBqTG5pMk8tQ3dHTVl0QkhsY2FJM0ZucDZHUE1QZ1BBblFZQ3daVUJyUEQzZGdzZ0lkbkFhOEV1UUc4QnJmVnVjWmhpZDdZQm1WWFpDanR3dw?oc=5",
+      "publisher": "IndulgExpress",
       "published": "2026-11-20",
       "discovery": "Jason and Lucia"
     },
@@ -133,11 +167,39 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA VI: 5 Things Players Love and 5 Complaints They Have With Rockstar's Biggest Game Yet - Smartprix",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVVRTXBaNDgzYkQzeUsydHh0SXhjcTZiQXNmbmV1TENpNmxHVjZiUmhFU241ZmVwcTJoNTVrbnlRdlhuM1BkX2hpYTkxVGRqN1NpenNDS2tURzFnMkNWSURURWlOaXQxYmtQcUhFTWRONm9BbEQ2bWRydTBkQjB0SmhHU09DRUpJZjFiYlJ4ajhHMzZHaDR4ZGpjWWhJM0lZcU9FeXZMN1g1TngyWDlrNkRRaExBdE92VE9IMQ?oc=5",
-      "publisher": "Smartprix",
+      "title": "The 13-year wait is over! GTA 6 achieved a record score on its first day. - Haberler.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSy1HamZRaFIteXByUnZGaTdPR0xNSmVZS3BoX0QwZUNUQS1TQUhYdUUtamlENVJSWjlSdUh6em1DLUpmUEdoajVjT2UtNjU1Rm0zbmZJei14ODFkNjI0WnBJWks3RUpyM2Y1ekV3MFZFSFk3ZlNobVR1akI2emZhWVhuWERWUFVx?oc=5",
+      "publisher": "Haberler.com",
       "published": "2026-11-19",
       "discovery": "Gaming reports"
+    },
+    {
+      "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhaczEyQ0Viem9jME1tWUMwNkt0RG1wcTNmZ2FadHRlN3FkVVItNjl6c3ZqOGc4aGk4TlFJYnVmWTFFOE13ajgzay1uZU93SGR1SzBFYjUydDQ4Wl9qU1BxOHU1Wm9DazRMaW9yNmc0TXVJeTYxakdRVEthQmRMVHJEeGFsbk5KOHBKb3JyaFR5bHVZaHdmR3A4TQ?oc=5",
+      "publisher": "Oyun Günlüğü",
+      "published": "2026-11-19",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "In GTA 6, the Ultimate Male Fantasy Is Being a Good Boyfriend - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc1BjcFNZNFRXUW1nNDlZaTMxaVJoa2RNQjZiTE96b0pBOWMtMFNCSlptUkx0MjMzeV84WUU2WVZTSjAtR2pNM0lxSjJ4X1lSM3IwLVc4R0JrS2p0SVVPWlp6TGltLXRsaGw2ZW96bm55Z1Y1RTVMLTJhM2pmOGs0dU1YVlRreUJIVVc2UmE5dTZiLURjM3c5eXdR?oc=5",
+      "publisher": "Newsweek",
+      "published": "2026-11-19",
+      "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "'GTA 6' Is Triggering Men Who Are Learning How To Have A Girlfriend - Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEN0R2RNU21qV2liQ0lZQkwyRUhQTXVDQmk1emtiblY3NWtCQktGcUJCaGpnanBJYm1yZHRIUmtzWUF5eWNmNUoweDBoLTJodC1maWFxY080ckVGY1JZanRCeVJ5bTFpXy11ZTBXbE5zZVRsXzZQclQ4U1hYRFRteFFDQjJLYU0?oc=5",
+      "publisher": "Polygon.com",
+      "published": "2026-11-19",
+      "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
+      "publisher": "GAMINGbible",
+      "published": "2026-11-19",
+      "discovery": "Jason and Lucia"
     },
     {
       "title": "GTA 6 Links Jason’s Home Repairs to His Relationship With Lucia - cwibc.co.id",
@@ -148,7 +210,7 @@
     },
     {
       "title": "Grand Theft Auto VI Error Troubleshooting - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tWDM4OG1sMF9kWkFoQ3ZzRmRMU0w0S2dtTGg1UGZPeVdIYUVWQmM0c3Nnb21uZHBpUXJqZU9IWnNjVmQ1cDJIdVF5WnVwdURETmZZUVROYnZqTXVRczN3UXBMMFBMUHkwM2VXYjJKbktZRUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEtja01IMlNaR2w4RFZKemFrOEpWY2RaSkJ2RjlIcjliV3hCSGYzUXFNVC1ESWV0TkE1QWZjcjVEZ3FTeERKRTEwOWlxcVdsWXozTnIzSElldXFHVnluUDlDSUNBdnRSN2tKR2wxZDRoaDYxTmpxZDloT01wbjN6YVpCVWJtYVlhb0ZDODczVjBLUE9jMGEwWVBFQmhqNHRtQ0dfT1Z0Wktkd0k?oc=5",
       "publisher": "Rockstar Games",
       "published": "2026-11-18",
       "discovery": "Rockstar site search",
@@ -169,11 +231,32 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "Grand Theft Auto VI, the first game in the franchise in over a decade, “is a game about love and relationships, their joy and heartache, and the work required to make them successful,” writes Yussef Cole. It’s also a New",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1RpMVhzZFFjVFZESk9rckozQ2hOVUJSd2xoSTQ0dDhlVnZFSlBRLTFGbVB0SDYyNjVqQ1k2eDZUXy04U3pzNmt0aEFUcjhyeXFEWV8tZ0xreWdEbTN5eXFYUk9KcFIwa0cyNXk1bW83c3BrOXl3M1B4RUJkLWp0N3hoblFPYjk5SjM0QTV2bVVQRGM2SFZxS3VnQlBKY29zQUNLN2JISV9GaTZDRHByRXdEQjJFcWdSVWcycU9TQTV3YVVKVzB0ZWJMSGF5ZDE0cEJn?oc=5",
-      "publisher": "Facebook",
+      "title": "'GTA 6' Sets Metacritic All-Time Record As First Reviews Finally Detail Rockstar's Masterpiece - MovieWeb",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Yb3FVNWN2N196NkxpN2ZXNDB0Xzl1MlJkS0EzRm5udmlZOEhkbU1UdTROeGh5NmUzZHRSejYyM3NaSWo2dGprM0EwZXVyOVMtdXpGRQ?oc=5",
+      "publisher": "MovieWeb",
       "published": "2026-11-18",
-      "discovery": "Jason and Lucia"
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA 6 Review Scores Roundup: Every Rating as Metacritic Hits 99 - The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjYyQ3M1LUYtTUlJdTRzc0ZadEdUTGZZdWQxZl80aHR0dFpFT1dMc0VyZjRWQl9zRWtHM3FyUHFaQVA2RFc2Vl9Dc0ZOa1djRHpvdTVTWjhVNllqcVJXa3RRdnpxcC1JYnBZRm9oRXpic3R0cmZCc1l6UEZIWGFiUGFySjg2a3BFdHF1Yk1JZFBnUEYyRXlLZ0NPVEk?oc=5",
+      "publisher": "The Mac Observer",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHlUdEJLendPUjJ2MGJSMGdCeG9ONUN4Z1pONWZFRnJaM0w0Wmh3ZjFybWFfU3ExdFdqWkl6ZlhwTTQwRmdLSUU3NnVxSlNITnVEa0p5UUcxVE5mcjhGbzNLYnFUd2cya0RPMXF3OWlUbkN0TTdBdnRkdnZhTll3YzZ4LTJlWnVQSjAybzBiN3lMUnRoOE9PbzhiZTczRmhSdnlzY0Q4YnhNN1VwdGdPdDBhd3NyYjVHc19WVG50OWNWWVE?oc=5",
+      "publisher": "KotaWorld",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA 6 reportedly unlocks in New Zealand. Geography gets the last laugh - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PNHVYRmVYRkRvblVhOUctalJRd28wYXhlb00ySW44dDFfS0wySl9kMUE0ZGtxWFV6b3pJVFl5eklfNHZBSWpZ?oc=5",
+      "publisher": "Digg",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
     },
     {
       "title": "Issues installing Grand Theft Auto VI - Rockstar Games",
@@ -182,21 +265,6 @@
       "published": "2026-11-09",
       "discovery": "Rockstar site search",
       "publisher_url": "https://support.rockstargames.com"
-    },
-    {
-      "title": "Grand Theft Auto VI - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NMUJ1Uk9YQ1JNMDNWZUd4Z19IMExhTDdBR25tXzJTd0JSbVVtMEpYWVJDZ1hhY29FOEhCQmduMHpMMHpHdjItcTdVUEhXMzFMRWc4?oc=5",
-      "publisher": "Rockstar Games",
-      "published": "2026-11-04",
-      "discovery": "Rockstar site search",
-      "publisher_url": "https://www.rockstargames.com"
-    },
-    {
-      "title": "GTA 6: Official Launch Trailer, File Size, Release Date, Gameplay And More - Man of Many",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHo0azl0d3pJaTlWTnlRX3dQSVZEejZWNFhLak9uOUlpRnpXNnI3UlRyZGZNLVY4R1VBc3lRalo0OUtXN29jR1UtbDY1dG5CUlRta2pabGpUQWx5bmJpb3pocldNcW84Q1EwdmN5VGhieUk3cmhIaEdjVHl4bGFURTJiaEpkWmVxam1nYk1YN2llTXljU0RJZzF3cDdCMjlkVVFtVGdQY1pKWHc?oc=5",
-      "publisher": "Man of Many",
-      "published": "2026-11-04",
-      "discovery": "Jason and Lucia"
     },
     {
       "title": "Grand Theft Auto VI Pre-Load Begins on November 10 - Rockstar Games",
