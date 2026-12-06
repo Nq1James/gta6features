@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:35:24+00:00",
+  "updated": "2026-12-06T13:22:17+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -121,13 +121,6 @@
       "publisher_url": "https://www.rockstargames.com"
     },
     {
-      "title": "GTA 6: 99 Metascore vs 5.6 User Score on Metacritic - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYTViamQzR3VvNFhxTkxjekJGX1ZadTV2eERqREJVaTJLblEtcFpDeHRvNl9WcjJGNEVKODVZYXpOWHc2d3Y0QnliclFTV0I5d1R4eTg0QjdmaFVrbzN4dVpHWlI4Q2I0Y3ZmTWpLeno5VmJZUm1fTQ?oc=5",
-      "publisher": "shattered.io",
-      "published": "2026-12-03",
-      "discovery": "Gaming reports"
-    },
-    {
       "title": "In-game radio not working in Grand Theft Auto VI - Rockstar Games",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVDRaNFZnbXhCTlc5WmczY0YzbWtpeHRQWmFoNndKY0puMDRmdE9tcFZNUmZkY29zRzVTdHNORk0ta1I2RjAweTJCcUllSmRKMVIyVFB3OFlud19JV1NNN21kUl9fWDlsV0NGbHR0c0NsR1JiNmNzTDdCSEFjOU5CZjVLMzFteGY2YXExSF9QSkNqWWZzakRBWkc5ZFlxU0hMZW9jalBHMmt1Tmh5N2FOc3U5aU8?oc=5",
       "publisher": "Rockstar Games",
@@ -149,6 +142,13 @@
       "publisher": "The Conversation",
       "published": "2026-11-30",
       "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "GTA 6: 99 Metascore vs 5.6 User Score on Metacritic - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYTViamQzR3VvNFhxTkxjekJGX1ZadTV2eERqREJVaTJLblEtcFpDeHRvNl9WcjJGNEVKODVZYXpOWHc2d3Y0QnliclFTV0I5d1R4eTg0QjdmaFVrbzN4dVpHWlI4Q2I0Y3ZmTWpLeno5VmJZUm1fTQ?oc=5",
+      "publisher": "shattered.io",
+      "published": "2026-11-25",
+      "discovery": "Gaming reports"
     },
     {
       "title": "How GTA VI redefines gaming for Bengaluru fans - The New Indian Express",
