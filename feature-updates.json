@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:23:54+00:00",
+  "updated": "2026-12-09T01:42:25+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -95,19 +95,12 @@
   ],
   "sources": [
     {
-      "title": "GTA 6 developers fear post-launch layoffs, Eurogamer and IGN report - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11dG4zSmlaZEZtVG9FV3kycXh4a0YteE1TZHdwV2ZEcVBScFp3MHlfeGZVN2xvZjBBNmJNbHk4amNmU1lOS2ln?oc=5",
-      "publisher": "Digg",
-      "published": "2026-12-08",
-      "discovery": "Gaming reports"
-    },
-    {
-      "title": "Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY2FfREpYaW9qTDUwdEhNQVFWaWk0ekw4MTJUdHdxSzUwb184RVBEaGl5VFJ6S29pMHFHRDI1YTIxZlZCVDlUdlk4Y1BMamVKNkxrM0Z6T3BZRXY1S21FTURSM1RxRGJKUU5UTkpuNXVHU2pIejNid1RFOXlFUFFwOFZZYi1BOGZsNmxsdDlJZzA1NjJVVXdsQjJoVmt1SWdqN2JYb01ramZmb3d2ZkF3cUw4MmZlaUdRSG9RNnp5Sks3S000WXZ2cXQ5U3Y?oc=5",
+      "title": "Claiming linked Rockstar Games account benefits in Grand Theft Auto VI - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQemZBbDEzUS0wVER1S1ZWTHVRMmVuZUtTSlZlUDBzTFNnRnZSUzFvc0xDRXBpS3N2WE5FV0NwMHlCQVBYSUhHa05LcE0zc0puc0NyYUhRUUpySW53NTRaazdWYU90Z0JkYTl2OFBvbFltWElRTFpDbE9OUzI4SXlvaGM4dEpXMXVFaklseDJ1N3JTYWRrSEE4OEFMUXUzeE0zUHBpNmpIUjdNbzlnbHFRUFNYa1pqMldweGhVWGhCTERQZG9rV0FscXV3ZTRUUUFnWmc?oc=5",
       "publisher": "Rockstar Games",
       "published": "2026-12-03",
       "discovery": "Rockstar site search",
-      "publisher_url": "https://www.rockstargames.com"
+      "publisher_url": "https://support.rockstargames.com"
     },
     {
       "title": "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S) - Rockstar Games",
