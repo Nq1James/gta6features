@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T02:05:28+00:00",
+  "updated": "2026-12-10T08:27:19+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -76,15 +76,6 @@
     },
     {
       "topic": "world",
-      "title": "Grand Theft Auto 6 review - the most believable and unbelievable video game world ever mad",
-      "summary": "Headline reported by Eurogamer.net: Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85djhnTjZXcmo2NG11UVN5V1FTTUhBS3ZKMm9DLXJfbFgzdUpCTkQ5eHBkRVhXOFFITzZaSk1fUXFETHRpVFFJS2RHc18tR2VHUnpsZjJOOF9yLUYzSjFrTg?oc=5",
-      "source_title": "Eurogamer.net: Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
-      "published": "2026-11-18"
-    },
-    {
-      "topic": "world",
       "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - Ko",
       "summary": "Headline reported by KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "status": "reported",
@@ -94,6 +85,14 @@
     }
   ],
   "sources": [
+    {
+      "title": "Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY2FfREpYaW9qTDUwdEhNQVFWaWk0ekw4MTJUdHdxSzUwb184RVBEaGl5VFJ6S29pMHFHRDI1YTIxZlZCVDlUdlk4Y1BMamVKNkxrM0Z6T3BZRXY1S21FTURSM1RxRGJKUU5UTkpuNXVHU2pIejNid1RFOXlFUFFwOFZZYi1BOGZsNmxsdDlJZzA1NjJVVXdsQjJoVmt1SWdqN2JYb01ramZmb3d2ZkF3cUw4MmZlaUdRSG9RNnp5Sks3S000WXZ2cXQ5U3Y?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-12-03",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://www.rockstargames.com"
+    },
     {
       "title": "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S) - Rockstar Games",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3ltQkl4bXA2RjJlR05fa0Q0OWJkYU1tR0hJVjdyT0NwaEhJa1lhMzMtTjNjME5qZG5zWjRHcjY2SmZoWldNWjA5R3oteDVRQUlFS04xeGJFb0dRUlNBeEdYdGVab19GZThKbTF5TlRMbEo1S2JpZWlZZjhuVVhmMDlfc2d2VUlGSnZjbjdUNThkdDU3VjBhQ0VrWlktUlVRcTFEeC1sUnVDRlpiaFFxSkd3RzI1blRiZGt6MUlYX01Fems?oc=5",
@@ -117,12 +116,11 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "Grand Theft Auto VI Launch Updates (PS5 / XBOX Series X|S) - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHlkTnpqQm9PWWxPaGVFTS1veDV1OUNUVVFPdDJ3LWtpbU1zMTZGMHFpajM2TVJYWHI2cS1xOGZnX2t5R09Ja2FuNEpDdnNpYXUxbmpSZEFCemZQR2lLNUt1NWRrT3VsRDdMSDkzZ01NSnY1bWR2R1AyU0lQQ2pDbHNIODBWci1GSENjX0lfRjRlaHRrZllKWDVQS2tCWS1XNWgtU1MyM1lFbmJHd1JjQU9JVFFqbmJXQ3pKbGg0TQ?oc=5",
-      "publisher": "Rockstar Games",
-      "published": "2026-11-23",
-      "discovery": "Rockstar site search",
-      "publisher_url": "https://support.rockstargames.com"
+      "title": "How GTA VI redefines gaming for Bengaluru fans - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnRwTTFVcWd3Wi1sT0c2eDg5aS1sTS1zTWF6cVlUclhSdnVfUjd6b0hJNFlMMFNacG5zci1DWkJPZWxpZlpuRTZrSGRlR3BMNE5IRFJzTVllaGhsWmpDSFIzSEMxRjgzQzBDZFQ1YjMzd1Y5UC1UbUdKbTZ1Z21fc2QzWVd2d3JGNF9RLVB4Mk1FaVV5VzJ3c3dpWkNIblVBQTJISW1BMTBQM3VF0gG6AUFVX3lxTE5ZZ2VEdnFaNlF0SDY0bnJpN1ZNQjNXWE03bFoxdzZESXluc2w3UUxidDdxVUU1VkVVSDRDVTBQVWUteVdSX2IxVVVGVzhpOHBWY1JncUYya1pnZVdaWkljWVZHajA1emctVUJ0dXB0Ul9zTkh4UnZKUmp6a2dZTGZQZTFqWlNiTmU4VVJxbzUwdEY5TzJrS3Y4a21UOElpZzN4WjBOSnVTQ2xHV29CMFhOUTJoUmdka0lBZw?oc=5",
+      "publisher": "The New Indian Express",
+      "published": "2026-11-24",
+      "discovery": "Jason and Lucia"
     },
     {
       "title": "Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over - PCMag",
@@ -160,16 +158,16 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "Grand Theft Auto VI: Out Now - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtaFUxS2pNTHhQbEVpS1BJdWUyR0NSaU1ZSDZURVFxWVVkYmVyQjJBclNXbzVXQlNMZ1VXdHh3aW5xMUF4RU8xenk0YkxWRkVwdnc?oc=5",
+      "title": "Grand Theft Auto VI Now Available - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWdwZ19FWUxxVGJyMl9peEJpcWRaY3hMcHFDbXE3UzlNMzRhZUthNGY1dmkyOXJ3cndhQnl6dlk0bnpaMzlSNG94RFdscU94RVJzejcweXhmNlRjTjJoY04yQkVNalQwaW1UOVZRSi12b2t5T2pqc2J3cGpQNC1vUFozM3dzSWJVVDJ3UWFGLXE2RlE3MFVZR2FtOA?oc=5",
       "publisher": "Rockstar Games",
       "published": "2026-11-19",
       "discovery": "Rockstar site search",
       "publisher_url": "https://www.rockstargames.com"
     },
     {
-      "title": "Grand Theft Auto VI Now Available - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWdwZ19FWUxxVGJyMl9peEJpcWRaY3hMcHFDbXE3UzlNMzRhZUthNGY1dmkyOXJ3cndhQnl6dlk0bnpaMzlSNG94RFdscU94RVJzejcweXhmNlRjTjJoY04yQkVNalQwaW1UOVZRSi12b2t5T2pqc2J3cGpQNC1vUFozM3dzSWJVVDJ3UWFGLXE2RlE3MFVZR2FtOA?oc=5",
+      "title": "Grand Theft Auto VI: Out Now - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtaFUxS2pNTHhQbEVpS1BJdWUyR0NSaU1ZSDZURVFxWVVkYmVyQjJBclNXbzVXQlNMZ1VXdHh3aW5xMUF4RU8xenk0YkxWRkVwdnc?oc=5",
       "publisher": "Rockstar Games",
       "published": "2026-11-19",
       "discovery": "Rockstar site search",
@@ -242,13 +240,6 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85djhnTjZXcmo2NG11UVN5V1FTTUhBS3ZKMm9DLXJfbFgzdUpCTkQ5eHBkRVhXOFFITzZaSk1fUXFETHRpVFFJS2RHc18tR2VHUnpsZjJOOF9yLUYzSjFrTg?oc=5",
-      "publisher": "Eurogamer.net",
-      "published": "2026-11-18",
-      "discovery": "Gaming reports"
-    },
-    {
       "title": "GTA 6 Review Roundup – Grand Theft Auto VI Is Now The Highest Rated Game Of All Time - VICE",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTdm0tWGYyUDNaTm9fYXp6QjNGN2s4UmhtMTBXZ0RROU13T2IydkZpWjYxb2lsREE1Yk91cWxjRDUxaG1xR09oQjMzRDlWUkZfZkxLcjF4S0lGdDlQSlNZTi1iaw?oc=5",
       "publisher": "VICE",
@@ -259,6 +250,13 @@
       "title": "'GTA 6' Sets Metacritic All-Time Record As First Reviews Finally Detail Rockstar's Masterpiece - MovieWeb",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Yb3FVNWN2N196NkxpN2ZXNDB0Xzl1MlJkS0EzRm5udmlZOEhkbU1UdTROeGh5NmUzZHRSejYyM3NaSWo2dGprM0EwZXVyOVMtdXpGRQ?oc=5",
       "publisher": "MovieWeb",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA 6 Review Roundup: 99 on Metacritic and 118 Perfect Scores - TechPowerUp",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVFuWlZ1T01hSUJvdG40a0JPSS1xeHpzSDNlUnBzbkRxdnJfdGQ0VVU3RzNmeUZ5T00tQkx5RS1SejBrTWdqVmRWRkQxRWdTVFVXbHYyQmxfS2VLMFJfNHBPRVVCRC1IZHFqTXVSSHVwZHpNSFhOczRVcmtLd3U1SWN0WnhNQ3ZuRWlXM1dyR1E2bHczeVpCM1MwRdIBoAFBVV95cUxPQ0psclpCelZSWVVKdERRbVJmT1Z1UkZVQkNuWFlzRWlmQXg1WV96bkhjaXlKRkw5T0tlM1lrSFMyMjczZS1vZTZqVm0wMWhJV2E4VFh6LUcwMjVjWE9MRVZIQWhvSmZjZzlRVk9QaXZKM1hRdjRpRU54S3dZTTJ5YmFIZ1RPbXZoVkw4RXdZR2FXZzNGYk94YlBwSDBUWVAw?oc=5",
+      "publisher": "TechPowerUp",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
     },
@@ -283,13 +281,6 @@
       "published": "2026-11-09",
       "discovery": "Rockstar site search",
       "publisher_url": "https://support.rockstargames.com"
-    },
-    {
-      "title": "GTA 6: Official Launch Trailer, File Size, Release Date, Gameplay And More - Man of Many",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHo0azl0d3pJaTlWTnlRX3dQSVZEejZWNFhLak9uOUlpRnpXNnI3UlRyZGZNLVY4R1VBc3lRalo0OUtXN29jR1UtbDY1dG5CUlRta2pabGpUQWx5bmJpb3pocldNcW84Q1EwdmN5VGhieUk3cmhIaEdjVHl4bGFURTJiaEpkWmVxam1nYk1YN2llTXljU0RJZzF3cDdCMjlkVVFtVGdQY1pKWHc?oc=5",
-      "publisher": "Man of Many",
-      "published": "2026-11-04",
-      "discovery": "Jason and Lucia"
     }
   ],
   "notice": "Free automatic headline monitoring, not AI fact-checking. Summaries repeat source headlines; read original articles before treating a claim as confirmed."
