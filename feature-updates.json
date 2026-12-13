@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:02:44+00:00",
+  "updated": "2026-12-13T08:21:35+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -22,29 +22,11 @@
     },
     {
       "topic": "story",
-      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment hi",
-      "summary": "Headline reported by TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
-      "source_title": "TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "published": "2026-11-21"
-    },
-    {
-      "topic": "story",
       "title": "How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
       "summary": "Headline reported by PlayDayOne: How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
       "status": "reported",
       "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbmQ5SmVHZXRzVF9PaEhYLUR2SlBaVlBrNm1lWGVzWnJYQWlIdldRNVhwdUpyU0J0dEw4cVJDM0NfTXIteXd2YXp0WHRFVnAwajMwWXlXcDJRMnQ4NGpDOEEwVjdHQTlTeERUQWt6Rk1ldGt5RUE?oc=5",
       "source_title": "PlayDayOne: How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
-      "published": "2026-11-20"
-    },
-    {
-      "topic": "story",
-      "title": "GTA 6 Sex, Nudity and Relationships: The Complete Guide - GTA BOOM",
-      "summary": "Headline reported by GTA BOOM: GTA 6 Sex, Nudity and Relationships: The Complete Guide - GTA BOOM",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkhVR0JSckVvcjNIWEo5b0VhaWV2MTU1aHl4WFE5Zkh0RzVyeEZaRnNiUmJYTGpaVXhXbWhJRlVFbWZHRk5zZWNOLWJmQ0hSc3RUcmdYNGpkV0Z1OWhHeDE4MlY5aVhaU1pDeXVydm9vUXk3LVh4VHdNc2oxY2dWM3J5VkhTN3lYcnc?oc=5",
-      "source_title": "GTA BOOM: GTA 6 Sex, Nudity and Relationships: The Complete Guide - GTA BOOM",
       "published": "2026-11-20"
     },
     {
@@ -132,13 +114,6 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
-      "publisher": "TechSpot",
-      "published": "2026-11-21",
-      "discovery": "Gaming reports"
-    },
-    {
       "title": "GTA 6 Is Finally Here and Lives Up to the Hype: First Reactions and Discoveries - ADV - IGN Nordic",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOHZXNEo1MWVTYno1RVBucmtkYVdCcmRJUUxUcVlWZk1SZFRDT0pVRVZKWkNsVWZ6WGl4dGtHLVFGMk9KWnBfZXo2LS1VM016THFneEQyWGNLNVlGdkxKZlR2M0xDel94NnNPRWNsYmU4TG5zcGRaUnl3NlBYbFNUX0R1VnUwdFdUUnFaYVIyclB3N2ZJZ3BFTVRUeTlwd1JuMGp5X2dBNTV0UVBtdDl2ZndvVjByQWN3YWlUbjRoMXM3dXFqVFVaVWVibEY?oc=5",
       "publisher": "IGN Nordic",
@@ -156,13 +131,6 @@
       "title": "How to Have Sex in GTA 6 – Romance and Relationships Explained - PlayDayOne",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPbmQ5SmVHZXRzVF9PaEhYLUR2SlBaVlBrNm1lWGVzWnJYQWlIdldRNVhwdUpyU0J0dEw4cVJDM0NfTXIteXd2YXp0WHRFVnAwajMwWXlXcDJRMnQ4NGpDOEEwVjdHQTlTeERUQWt6Rk1ldGt5RUE?oc=5",
       "publisher": "PlayDayOne",
-      "published": "2026-11-20",
-      "discovery": "Jason and Lucia"
-    },
-    {
-      "title": "GTA 6 Sex, Nudity and Relationships: The Complete Guide - GTA BOOM",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkhVR0JSckVvcjNIWEo5b0VhaWV2MTU1aHl4WFE5Zkh0RzVyeEZaRnNiUmJYTGpaVXhXbWhJRlVFbWZHRk5zZWNOLWJmQ0hSc3RUcmdYNGpkV0Z1OWhHeDE4MlY5aVhaU1pDeXVydm9vUXk3LVh4VHdNc2oxY2dWM3J5VkhTN3lYcnc?oc=5",
-      "publisher": "GTA BOOM",
       "published": "2026-11-20",
       "discovery": "Jason and Lucia"
     },
@@ -211,16 +179,16 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
-      "publisher": "GAMINGbible",
+      "title": "'GTA 6' Is Triggering Men Who Are Learning How To Have A Girlfriend - Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEN0R2RNU21qV2liQ0lZQkwyRUhQTXVDQmk1emtiblY3NWtCQktGcUJCaGpnanBJYm1yZHRIUmtzWUF5eWNmNUoweDBoLTJodC1maWFxY080ckVGY1JZanRCeVJ5bTFpXy11ZTBXbE5zZVRsXzZQclQ4U1hYRFRteFFDQjJLYU0?oc=5",
+      "publisher": "Polygon.com",
       "published": "2026-11-19",
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "'GTA 6' Is Triggering Men Who Are Learning How To Have A Girlfriend - Polygon.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEN0R2RNU21qV2liQ0lZQkwyRUhQTXVDQmk1emtiblY3NWtCQktGcUJCaGpnanBJYm1yZHRIUmtzWUF5eWNmNUoweDBoLTJodC1maWFxY080ckVGY1JZanRCeVJ5bTFpXy11ZTBXbE5zZVRsXzZQclQ4U1hYRFRteFFDQjJLYU0?oc=5",
-      "publisher": "Polygon.com",
+      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
+      "publisher": "GAMINGbible",
       "published": "2026-11-19",
       "discovery": "Jason and Lucia"
     },
@@ -274,6 +242,13 @@
       "publisher": "The Mac Observer",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
+    },
+    {
+      "title": "Rockstar Reveals New Grand Theft Auto VI Gameplay Details Days Before Launch - KeenGamer",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWMyM2RFRnRVUFhPLUZkNWxGYXpFLURwekhGdEh4angtWlNXdWw5OUY0OHFrWUppa1BhLWk3UGRsMjBfXzNoSzIxeU9TeUpycllOajFZNGRZcUktN1B4cXVRb19VSW1iUjRZLUY1S2RGcG1tc0J5OUZydlF4TGhOeC1kbnJnSjdFUzNJTVRMb0Zod3Z5dHNiTUVkVkZ1ZWxtTGJndlNBWDNiZWp0elF0dW5ncklQQ2E1?oc=5",
+      "publisher": "KeenGamer",
+      "published": "2026-11-16",
+      "discovery": "Jason and Lucia"
     },
     {
       "title": "Game Activation for Grand Theft Auto VI - Rockstar Games",
