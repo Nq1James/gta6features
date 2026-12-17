@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:02:04+00:00",
+  "updated": "2026-12-17T13:21:44+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -37,6 +37,15 @@
       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2tQczRLWWR4Wng1empGeHBXQWZEWmx6c3JNOGlDSVVWOXRaMGFMLVNKcmEtWnBQMDlCZ3B3dUtvUmJhVVVsQmM4bE1WbEUwVW9lSVcwSUE4ZWh6bmtLRUlQdHBSRHBKMF95bmxoUm8wV01FUGluUXZ2ODhtMmxRYnlRRmp3T0JGTUl6dVZHY2tFbEhuMVB2T0lJa3pYb0drcmc?oc=5",
       "source_title": "PCMag: Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over - PCMag",
       "published": "2026-11-23"
+    },
+    {
+      "topic": "story",
+      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment hi",
+      "summary": "Headline reported by TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
+      "source_title": "TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
+      "published": "2026-11-21"
     },
     {
       "topic": "story",
@@ -85,15 +94,6 @@
     },
     {
       "topic": "world",
-      "title": "Grand Theft Auto 6 review - the most believable and unbelievable video game world ever mad",
-      "summary": "Headline reported by Eurogamer.net: Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85djhnTjZXcmo2NG11UVN5V1FTTUhBS3ZKMm9DLXJfbFgzdUpCTkQ5eHBkRVhXOFFITzZaSk1fUXFETHRpVFFJS2RHc18tR2VHUnpsZjJOOF9yLUYzSjFrTg?oc=5",
-      "source_title": "Eurogamer.net: Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
-      "published": "2026-11-18"
-    },
-    {
-      "topic": "world",
       "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - Ko",
       "summary": "Headline reported by KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "status": "reported",
@@ -112,6 +112,22 @@
     }
   ],
   "sources": [
+    {
+      "title": "Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXNlYUM5MlY2cE42dGVWR2ZuSnJmNER0YjJ0MVZGTGJuNmF5Ykg5bDNPcHhOU296RUNpNFgyR3NGNzYxWHJ1UW9Kd1IyNWFsbXc4OVdmUmJxYXRFamN1ZVktV1RyT3NybWVaRWFRWWpBcjRpVEMwVWFpQ2VYcUtUbmFEVHpRS1JBUkxkRHJxS2h4V2xMcHdDNlBmaWFZcjBkbTRIdVNKZkxXRWw3OXZ5X001R2s2UQ?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-12-11",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://www.rockstargames.com"
+    },
+    {
+      "title": "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S) - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3ltQkl4bXA2RjJlR05fa0Q0OWJkYU1tR0hJVjdyT0NwaEhJa1lhMzMtTjNjME5qZG5zWjRHcjY2SmZoWldNWjA5R3oteDVRQUlFS04xeGJFb0dRUlNBeEdYdGVab19GZThKbTF5TlRMbEo1S2JpZWlZZjhuVVhmMDlfc2d2VUlGSnZjbjdUNThkdDU3VjBhQ0VrWlktUlVRcTFEeC1sUnVDRlpiaFFxSkd3RzI1blRiZGt6MUlYX01Fems?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-12-08",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://support.rockstargames.com"
+    },
     {
       "title": "GTA 6 Tree Carving Location – How to Boost Jason and Lucia’s Relationship - VICE",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XcjRRSHFvU2JSOHU3cHRjTlZQSG9sdGstOGw3MnBQbXZ0YldranByX0NtZVVEazd3eUNtanlxbzdfVDFFcTk3b24zdW5xLUdqdENRcWxmTjdrSGdralpWVmM1VzBsN2U2dHh3SQ?oc=5",
@@ -146,6 +162,13 @@
       "publisher": "PCMag",
       "published": "2026-11-23",
       "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
+      "publisher": "TechSpot",
+      "published": "2026-11-21",
+      "discovery": "Gaming reports"
     },
     {
       "title": "How Grand Theft Auto changed gaming, and why GTA VI has so much to live up to - The Indian Express",
@@ -183,6 +206,14 @@
       "discovery": "Jason and Lucia"
     },
     {
+      "title": "Grand Theft Auto VI Now Available - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWdwZ19FWUxxVGJyMl9peEJpcWRaY3hMcHFDbXE3UzlNMzRhZUthNGY1dmkyOXJ3cndhQnl6dlk0bnpaMzlSNG94RFdscU94RVJzejcweXhmNlRjTjJoY04yQkVNalQwaW1UOVZRSi12b2t5T2pqc2J3cGpQNC1vUFozM3dzSWJVVDJ3UWFGLXE2RlE3MFVZR2FtOA?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-11-19",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://www.rockstargames.com"
+    },
+    {
       "title": "'Grand Theft Auto 6' Receives Near-Universal Acclaim From Critics, Scores 99 on Metacritic - The Hollywood Reporter India",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVWxUakNIUjNtM2dfZ29MNjUxa3FfUm5nSXQyLVRsYzhsV05uMU44Y3ZhMzdneEZvQTZvLWx4U2hNdTFVRm1NcUdUTUNidjYwRmpHaVo3YnJEbnhwSXQ0RFlYa1VreXBtT2hVMWE2SW0yX2l0QlVzTTI2Ql83TnhIYzgydXVXYlQwZGhxMklBMWdoc3U1Q05Pdi1RN1dMS1YxLUZoQUlIQXhvaXItYnpNdWdPT3ltbFlvX1lLcUxKZXk2Tm9xRlljdlFQcGhzV2pJSzNmY296M2d6alnSAegBQVVfeXFMTUU2VGNCX0NVZmQ4b2QxdE1WcE5oRzQzcjZ4dXRFSEJob1dRWFItVTlHS3RneXdXcER3a2VoMWNwMzliOXI0V3RLbGZBdmFHdnJHS0hlMWtfdXNZMWNIOTRaWFZ0Mm9NYlNuNXRqbjVUNjBZOEJjV0t6blFnVGRMQWNtd3J5LUdDTk1iSUtEM2JRdjluNjNqeFJZTHNYd2JvZ2JLWVpCdW1fTFltNFBURnE0bjNtZWt2VFZic1FCNVhMVlkzaHNtU0dBUC14UnBlY21xcFRGOFJsVnFQeDA2cUdSa0tYMWd1Sg?oc=5",
       "publisher": "The Hollywood Reporter India",
@@ -218,6 +249,14 @@
       "discovery": "Jason and Lucia"
     },
     {
+      "title": "Grand Theft Auto VI Error Troubleshooting - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEtja01IMlNaR2w4RFZKemFrOEpWY2RaSkJ2RjlIcjliV3hCSGYzUXFNVC1ESWV0TkE1QWZjcjVEZ3FTeERKRTEwOWlxcVdsWXozTnIzSElldXFHVnluUDlDSUNBdnRSN2tKR2wxZDRoaDYxTmpxZDloT01wbjN6YVpCVWJtYVlhb0ZDODczVjBLUE9jMGEwWVBFQmhqNHRtQ0dfT1Z0Wktkd0k?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-11-18",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://support.rockstargames.com"
+    },
+    {
       "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4MGtEekoxNmxYZ3FGZXJZUlNqb3ZHemE0VThkREdEY0lmelFLeFhOY05KZ0hRLXF5R1dubHNQYmx0ZHo2Unc0YXhidE1rLUZ0blBRZ2o5bmo1QzJKRGVJSENZVktwT05VWktxVzkwYzJEdW1uLXI5aTJITQ?oc=5",
       "publisher": "Esports.gg",
@@ -228,13 +267,6 @@
       "title": "GTA 6 Review Roundup – Grand Theft Auto VI Is Now The Highest Rated Game Of All Time - VICE",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTdm0tWGYyUDNaTm9fYXp6QjNGN2s4UmhtMTBXZ0RROU13T2IydkZpWjYxb2lsREE1Yk91cWxjRDUxaG1xR09oQjMzRDlWUkZfZkxLcjF4S0lGdDlQSlNZTi1iaw?oc=5",
       "publisher": "VICE",
-      "published": "2026-11-18",
-      "discovery": "Gaming reports"
-    },
-    {
-      "title": "Grand Theft Auto 6 review - the most believable and unbelievable video game world ever made - Eurogamer.net",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85djhnTjZXcmo2NG11UVN5V1FTTUhBS3ZKMm9DLXJfbFgzdUpCTkQ5eHBkRVhXOFFITzZaSk1fUXFETHRpVFFJS2RHc18tR2VHUnpsZjJOOF9yLUYzSjFrTg?oc=5",
-      "publisher": "Eurogamer.net",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
     },
@@ -258,6 +290,14 @@
       "publisher": "VICE",
       "published": "2026-11-18",
       "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "Issues installing Grand Theft Auto VI - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WX3M5UFFZeE5aMFJRLTI5djhQWGw0bUdyblFzSnRMaXdoQUZCZ1ZvNkpLMG16SHgwM3hza3ZjczRZRFI4UUs2czlEeWxabXU3OHA2NVR6SEZUeUcwMFAxMHNRSFdEaVVWNHR3Z0s5cl9pZ0E?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-11-09",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://support.rockstargames.com"
     }
   ],
   "notice": "Free automatic headline monitoring, not AI fact-checking. Summaries repeat source headlines; read original articles before treating a claim as confirmed."
