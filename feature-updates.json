@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:56:47+00:00",
+  "updated": "2026-12-18T22:08:00+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -31,15 +31,6 @@
     },
     {
       "topic": "story",
-      "title": "Clavicular Mocks GTA 6's Lucia and Jason's Storyline, Complaining About 'Simping' Missions",
-      "summary": "Headline reported by www.techtimes.co.uk: Clavicular Mocks GTA 6's Lucia and Jason's Storyline, Complaining About 'Simping' Missions - www.techtimes.co.uk",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTXRhbUpTQjNhTDkyNU9LVUtfUllzdGVpcXdSb05DVTg2bldkdWtvSjBheWx2WWkyLTFoSGpLb1ZVWmFfRE42MjhjaWpSdGxUcndUMmwtQnhWTkROVDBtN2MySXpTa1BRUzNWVGdoVnFKTHBlWTRpejlTcGhMaWxOUmQySzNkSlZuMEtmSXExTFB6Zw?oc=5",
-      "source_title": "www.techtimes.co.uk: Clavicular Mocks GTA 6's Lucia and Jason's Storyline, Complaining About 'Simping' Missions - www.techtimes.co.uk",
-      "published": "2026-11-27"
-    },
-    {
-      "topic": "story",
       "title": "GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
       "summary": "Headline reported by nss g-club: GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
       "status": "reported",
@@ -55,6 +46,15 @@
       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2tQczRLWWR4Wng1empGeHBXQWZEWmx6c3JNOGlDSVVWOXRaMGFMLVNKcmEtWnBQMDlCZ3B3dUtvUmJhVVVsQmM4bE1WbEUwVW9lSVcwSUE4ZWh6bmtLRUlQdHBSRHBKMF95bmxoUm8wV01FUGluUXZ2ODhtMmxRYnlRRmp3T0JGTUl6dVZHY2tFbEhuMVB2T0lJa3pYb0drcmc?oc=5",
       "source_title": "PCMag: Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over - PCMag",
       "published": "2026-11-23"
+    },
+    {
+      "topic": "story",
+      "title": "GTA 6 Branded a 'Simp Simulator' as Gamers Rage Over Buying Flowers and Doing Chores for G",
+      "summary": "Headline reported by www.techtimes.co.uk: GTA 6 Branded a 'Simp Simulator' as Gamers Rage Over Buying Flowers and Doing Chores for Girlfriend Lucia - www.techtimes.co.uk",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUFZRjVUajBfc0RTQzlOUXFxZk94SWpvbDk2ZzJOTG81WGVCdVRxeTZtNDViSDBybGhjckR5WnQyWG9YQ1l4cUZ2ZjFDWWo3TlRUcWQ3ckVlT09KWmpFdmowQzdHZFBRb01hTllWMWlqQTJ1a19xNGEtcEpURFEtT1VtUGlOS0hLV0RJcQ?oc=5",
+      "source_title": "www.techtimes.co.uk: GTA 6 Branded a 'Simp Simulator' as Gamers Rage Over Buying Flowers and Doing Chores for Girlfriend Lucia - www.techtimes.co.uk",
+      "published": "2026-11-22"
     },
     {
       "topic": "story",
@@ -150,13 +150,6 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "Clavicular Mocks GTA 6's Lucia and Jason's Storyline, Complaining About 'Simping' Missions - www.techtimes.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTXRhbUpTQjNhTDkyNU9LVUtfUllzdGVpcXdSb05DVTg2bldkdWtvSjBheWx2WWkyLTFoSGpLb1ZVWmFfRE42MjhjaWpSdGxUcndUMmwtQnhWTkROVDBtN2MySXpTa1BRUzNWVGdoVnFKTHBlWTRpejlTcGhMaWxOUmQySzNkSlZuMEtmSXExTFB6Zw?oc=5",
-      "publisher": "www.techtimes.co.uk",
-      "published": "2026-11-27",
-      "discovery": "Jason and Lucia"
-    },
-    {
       "title": "GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFgyVVRVZEpjNGxNU0FvYXQtN0lNd1RTZnY5Q05HR0VMaEpORUZtcEo1VF9DRlA2TXcycUFmRzRCQWxCcU13YWprdGdES1pWekNZc0dValFtaFJVYlA5VTJGdlZtSzVTWTkwcUgxM2dtbnpla2hGUFMtRmN0RnB5LTFKaEtCVTc0eHAyWkxEY3hmZldzak9zS2pDYzB4LTg?oc=5",
       "publisher": "nss g-club",
@@ -175,6 +168,13 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2tQczRLWWR4Wng1empGeHBXQWZEWmx6c3JNOGlDSVVWOXRaMGFMLVNKcmEtWnBQMDlCZ3B3dUtvUmJhVVVsQmM4bE1WbEUwVW9lSVcwSUE4ZWh6bmtLRUlQdHBSRHBKMF95bmxoUm8wV01FUGluUXZ2ODhtMmxRYnlRRmp3T0JGTUl6dVZHY2tFbEhuMVB2T0lJa3pYb0drcmc?oc=5",
       "publisher": "PCMag",
       "published": "2026-11-23",
+      "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "GTA 6 Branded a 'Simp Simulator' as Gamers Rage Over Buying Flowers and Doing Chores for Girlfriend Lucia - www.techtimes.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUFZRjVUajBfc0RTQzlOUXFxZk94SWpvbDk2ZzJOTG81WGVCdVRxeTZtNDViSDBybGhjckR5WnQyWG9YQ1l4cUZ2ZjFDWWo3TlRUcWQ3ckVlT09KWmpFdmowQzdHZFBRb01hTllWMWlqQTJ1a19xNGEtcEpURFEtT1VtUGlOS0hLV0RJcQ?oc=5",
+      "publisher": "www.techtimes.co.uk",
+      "published": "2026-11-22",
       "discovery": "Jason and Lucia"
     },
     {
