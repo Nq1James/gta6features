@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:25:49+00:00",
+  "updated": "2026-12-19T21:26:40+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -10,6 +10,15 @@
       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb182UGVNY3BUYTFjUUVyNGFUOUlwNTBuWmxhOFNMWHMyQUw0MG1nTUdacl9wWXAyak9EUnJ3by1FUGpmdjllblNTUW9UZmpqWmlEb2NlMTV1SERxRDJjVXRKaUwzZGRYZlN0QkpGNDRQaWRvREhqNE9kYmN3T3BKSl9SQzVyTTE5RGpQc3ZpVXl5c0dESnRBMXhfdWpNLUVJRVYyUUFic1luZGR1WW9TNWVyMWFFTXF4SEY1R1p4ZEE?oc=5",
       "source_title": "The Tab: Game Awards goss as people spot moment Jason and Lucia’s GTA 6 actors ‘soft launch’ relationship - The Tab",
       "published": "2026-12-11"
+    },
+    {
+      "topic": "story",
+      "title": "GTA 6 Tree Carving Location – How to Boost Jason and Lucia’s Relationship - VICE",
+      "summary": "Headline reported by VICE: GTA 6 Tree Carving Location – How to Boost Jason and Lucia’s Relationship - VICE",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XcjRRSHFvU2JSOHU3cHRjTlZQSG9sdGstOGw3MnBQbXZ0YldranByX0NtZVVEazd3eUNtanlxbzdfVDFFcTk3b24zdW5xLUdqdENRcWxmTjdrSGdralpWVmM1VzBsN2U2dHh3SQ?oc=5",
+      "source_title": "VICE: GTA 6 Tree Carving Location – How to Boost Jason and Lucia’s Relationship - VICE",
+      "published": "2026-12-07"
     },
     {
       "topic": "story",
@@ -49,15 +58,6 @@
     },
     {
       "topic": "story",
-      "title": "GTA 6 Branded a 'Simp Simulator' as Gamers Rage Over Buying Flowers and Doing Chores for G",
-      "summary": "Headline reported by www.techtimes.co.uk: GTA 6 Branded a 'Simp Simulator' as Gamers Rage Over Buying Flowers and Doing Chores for Girlfriend Lucia - www.techtimes.co.uk",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUFZRjVUajBfc0RTQzlOUXFxZk94SWpvbDk2ZzJOTG81WGVCdVRxeTZtNDViSDBybGhjckR5WnQyWG9YQ1l4cUZ2ZjFDWWo3TlRUcWQ3ckVlT09KWmpFdmowQzdHZFBRb01hTllWMWlqQTJ1a19xNGEtcEpURFEtT1VtUGlOS0hLV0RJcQ?oc=5",
-      "source_title": "www.techtimes.co.uk: GTA 6 Branded a 'Simp Simulator' as Gamers Rage Over Buying Flowers and Doing Chores for Girlfriend Lucia - www.techtimes.co.uk",
-      "published": "2026-11-22"
-    },
-    {
-      "topic": "story",
       "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment hi",
       "summary": "Headline reported by TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
       "status": "reported",
@@ -76,11 +76,11 @@
     },
     {
       "topic": "world",
-      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
-      "summary": "Headline reported by IndulgExpress: GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - Indulge Express",
+      "summary": "Headline reported by Indulge Express: GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - Indulge Express",
       "status": "reported",
       "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamJWU2d4ckpIUnJ1M1pZTnpWWDRQTjhsdFA0NDYwQnNrd0NmekdtVVg3OTM0Vkp2UUZUQXg1WGpZSEdEUVpyejNSLVZiQ3V5VmkxU3NsOHdlQ1oyLUZ0VjFYUGxCT1NKTDFvR1pwZHV3b1AtZ3RYenVpV3EtMzVLaGNPMTk2elhLVkk2enZEWTQ2cGRFc3J0UkdsX2dSeUJTRkJmWkV0MndEOUtOZUpzZkwzUm9sWkZBcDBUUnhIV3E4bl850gHSAUFVX3lxTE5rWWt0YUtMT0h0eXcybmFtUTV3VXY0QldwSlJrZTVYc1JLSWs4UFZhUWw5ZU5GY0FpZFFzNU1CQmZ2MEdSTW1nVHFILWcyZUVlNVFKNmNGQTZtTlZuWE90VUc0eTZrWkRmdWNYQTM3QXNJYl8zdFdONmJBek9YbUpXMzBqTG5pMk8tQ3dHTVl0QkhsY2FJM0ZucDZHUE1QZ1BBblFZQ3daVUJyUEQzZGdzZ0lkbkFhOEV1UUc4QnJmVnVjWmhpZDdZQm1WWFpDanR3dw?oc=5",
-      "source_title": "IndulgExpress: GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "source_title": "Indulge Express: GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - Indulge Express",
       "published": "2026-11-20"
     },
     {
@@ -102,13 +102,13 @@
       "published": "2026-11-19"
     },
     {
-      "topic": "story",
-      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum ",
-      "summary": "Headline reported by GAMINGbible: GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "topic": "activities",
+      "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
+      "summary": "Headline reported by Esports.gg: GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
-      "source_title": "GAMINGbible: GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
-      "published": "2026-11-19"
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4MGtEekoxNmxYZ3FGZXJZUlNqb3ZHemE0VThkREdEY0lmelFLeFhOY05KZ0hRLXF5R1dubHNQYmx0ZHo2Unc0YXhidE1rLUZ0blBRZ2o5bmo1QzJKRGVJSENZVktwT05VWktxVzkwYzJEdW1uLXI5aTJITQ?oc=5",
+      "source_title": "Esports.gg: GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
+      "published": "2026-11-18"
     }
   ],
   "sources": [
@@ -134,6 +134,13 @@
       "published": "2026-12-08",
       "discovery": "Rockstar site search",
       "publisher_url": "https://support.rockstargames.com"
+    },
+    {
+      "title": "GTA 6 Tree Carving Location – How to Boost Jason and Lucia’s Relationship - VICE",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XcjRRSHFvU2JSOHU3cHRjTlZQSG9sdGstOGw3MnBQbXZ0YldranByX0NtZVVEazd3eUNtanlxbzdfVDFFcTk3b24zdW5xLUdqdENRcWxmTjdrSGdralpWVmM1VzBsN2U2dHh3SQ?oc=5",
+      "publisher": "VICE",
+      "published": "2026-12-07",
+      "discovery": "Jason and Lucia"
     },
     {
       "title": "Playing Jason and Lucia's relationship at its lowest level in GTA 6 has some pretty grim consequences - The Tab",
@@ -171,13 +178,6 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "GTA 6 Branded a 'Simp Simulator' as Gamers Rage Over Buying Flowers and Doing Chores for Girlfriend Lucia - www.techtimes.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMUFZRjVUajBfc0RTQzlOUXFxZk94SWpvbDk2ZzJOTG81WGVCdVRxeTZtNDViSDBybGhjckR5WnQyWG9YQ1l4cUZ2ZjFDWWo3TlRUcWQ3ckVlT09KWmpFdmowQzdHZFBRb01hTllWMWlqQTJ1a19xNGEtcEpURFEtT1VtUGlOS0hLV0RJcQ?oc=5",
-      "publisher": "www.techtimes.co.uk",
-      "published": "2026-11-22",
-      "discovery": "Jason and Lucia"
-    },
-    {
       "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
       "publisher": "TechSpot",
@@ -190,13 +190,6 @@
       "publisher": "Meteora Web",
       "published": "2026-11-21",
       "discovery": "Gaming reports"
-    },
-    {
-      "title": "How Grand Theft Auto changed gaming, and why GTA VI has so much to live up to - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUHoyOVFzWXRLaDBOdFVDNndZZDlhZnBaSzZSUmtkTUF5N1dBdEJLTzRnM2NjZGVmNEh0SVZRbjFacG9aTTBuTFo5Y2R5ZUVlVWs3emtWaC1WV3VUbWVtU2d1X2FhcTlOM0xHdmFnaU82MWo4TC03RGlOdnZTUTgwa05yLWp4bXhoM0gtQVlSRjdGbnYzMkQ0U19JbjM0YTJkdUQyaVBxZ2dxazNzUUltQ3Q4b3QxcDJBRkx6VElQNVFUMEtxLXAtOFJKY9IB0gFBVV95cUxOLWFNZGV3Q2h3RDlDRVg0OHNxTmlRbjVvMVIxeEhvYVltNzZrd2MzSkszbl82YVV2MHBrZHF1Q3QzcXhpVzFYek5wejhZWGRGYURHdjM2NjhnU2ZieWRoenFVd0UzQ3ZOM1lhaUViNGtLQmszTFh5QVFocHpKdFBKNkY4czJma2tLUHFPWnBnbmdSLUduWlIwbVozakRkd1UwRWtjaEZ3Smt5R0tpcWIzYm5vVHBJdFhhLTZwNWRTVFpMMEh1WWxRUGlsY01FOW5VX1E?oc=5",
-      "publisher": "The Indian Express",
-      "published": "2026-11-21",
-      "discovery": "Jason and Lucia"
     },
     {
       "title": "GTA 6 debuts at 99 on Metacritic, tying Ocarina of Time’s all-time record - GamesHub",
@@ -213,9 +206,9 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - Indulge Express",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamJWU2d4ckpIUnJ1M1pZTnpWWDRQTjhsdFA0NDYwQnNrd0NmekdtVVg3OTM0Vkp2UUZUQXg1WGpZSEdEUVpyejNSLVZiQ3V5VmkxU3NsOHdlQ1oyLUZ0VjFYUGxCT1NKTDFvR1pwZHV3b1AtZ3RYenVpV3EtMzVLaGNPMTk2elhLVkk2enZEWTQ2cGRFc3J0UkdsX2dSeUJTRkJmWkV0MndEOUtOZUpzZkwzUm9sWkZBcDBUUnhIV3E4bl850gHSAUFVX3lxTE5rWWt0YUtMT0h0eXcybmFtUTV3VXY0QldwSlJrZTVYc1JLSWs4UFZhUWw5ZU5GY0FpZFFzNU1CQmZ2MEdSTW1nVHFILWcyZUVlNVFKNmNGQTZtTlZuWE90VUc0eTZrWkRmdWNYQTM3QXNJYl8zdFdONmJBek9YbUpXMzBqTG5pMk8tQ3dHTVl0QkhsY2FJM0ZucDZHUE1QZ1BBblFZQ3daVUJyUEQzZGdzZ0lkbkFhOEV1UUc4QnJmVnVjWmhpZDdZQm1WWFpDanR3dw?oc=5",
-      "publisher": "IndulgExpress",
+      "publisher": "Indulge Express",
       "published": "2026-11-20",
       "discovery": "Jason and Lucia"
     },
@@ -263,11 +256,12 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
-      "publisher": "GAMINGbible",
-      "published": "2026-11-19",
-      "discovery": "Jason and Lucia"
+      "title": "Grand Theft Auto VI Error Troubleshooting - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEtja01IMlNaR2w4RFZKemFrOEpWY2RaSkJ2RjlIcjliV3hCSGYzUXFNVC1ESWV0TkE1QWZjcjVEZ3FTeERKRTEwOWlxcVdsWXozTnIzSElldXFHVnluUDlDSUNBdnRSN2tKR2wxZDRoaDYxTmpxZDloT01wbjN6YVpCVWJtYVlhb0ZDODczVjBLUE9jMGEwWVBFQmhqNHRtQ0dfT1Z0Wktkd0k?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-11-18",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://support.rockstargames.com"
     },
     {
       "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
