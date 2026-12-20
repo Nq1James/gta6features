@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:26:40+00:00",
+  "updated": "2026-12-20T05:14:40+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -10,15 +10,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb182UGVNY3BUYTFjUUVyNGFUOUlwNTBuWmxhOFNMWHMyQUw0MG1nTUdacl9wWXAyak9EUnJ3by1FUGpmdjllblNTUW9UZmpqWmlEb2NlMTV1SERxRDJjVXRKaUwzZGRYZlN0QkpGNDRQaWRvREhqNE9kYmN3T3BKSl9SQzVyTTE5RGpQc3ZpVXl5c0dESnRBMXhfdWpNLUVJRVYyUUFic1luZGR1WW9TNWVyMWFFTXF4SEY1R1p4ZEE?oc=5",
       "source_title": "The Tab: Game Awards goss as people spot moment Jason and Lucia’s GTA 6 actors ‘soft launch’ relationship - The Tab",
       "published": "2026-12-11"
-    },
-    {
-      "topic": "story",
-      "title": "GTA 6 Tree Carving Location – How to Boost Jason and Lucia’s Relationship - VICE",
-      "summary": "Headline reported by VICE: GTA 6 Tree Carving Location – How to Boost Jason and Lucia’s Relationship - VICE",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XcjRRSHFvU2JSOHU3cHRjTlZQSG9sdGstOGw3MnBQbXZ0YldranByX0NtZVVEazd3eUNtanlxbzdfVDFFcTk3b24zdW5xLUdqdENRcWxmTjdrSGdralpWVmM1VzBsN2U2dHh3SQ?oc=5",
-      "source_title": "VICE: GTA 6 Tree Carving Location – How to Boost Jason and Lucia’s Relationship - VICE",
-      "published": "2026-12-07"
     },
     {
       "topic": "story",
@@ -102,6 +93,15 @@
       "published": "2026-11-19"
     },
     {
+      "topic": "story",
+      "title": "GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
+      "summary": "Headline reported by PlayDayOne: GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RFZqcFBUTkttLWx2UFNGLUVBejdJUWdqRkdOOUhkY3hXLXBSQmxUbEFjNi05dmlxSkdnMnNZNmdLYXZGY0g2QUNlcXBERzdsb3Y5ODZZLWlTaHpIdjJYbFhxS2VQOEU?oc=5",
+      "source_title": "PlayDayOne: GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
+      "published": "2026-11-19"
+    },
+    {
       "topic": "activities",
       "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "summary": "Headline reported by Esports.gg: GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
@@ -134,13 +134,6 @@
       "published": "2026-12-08",
       "discovery": "Rockstar site search",
       "publisher_url": "https://support.rockstargames.com"
-    },
-    {
-      "title": "GTA 6 Tree Carving Location – How to Boost Jason and Lucia’s Relationship - VICE",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XcjRRSHFvU2JSOHU3cHRjTlZQSG9sdGstOGw3MnBQbXZ0YldranByX0NtZVVEazd3eUNtanlxbzdfVDFFcTk3b24zdW5xLUdqdENRcWxmTjdrSGdralpWVmM1VzBsN2U2dHh3SQ?oc=5",
-      "publisher": "VICE",
-      "published": "2026-12-07",
-      "discovery": "Jason and Lucia"
     },
     {
       "title": "Playing Jason and Lucia's relationship at its lowest level in GTA 6 has some pretty grim consequences - The Tab",
@@ -228,16 +221,16 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "The 13-year wait is over! GTA 6 achieved a record score on its first day. - Haberler.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSy1HamZRaFIteXByUnZGaTdPR0xNSmVZS3BoX0QwZUNUQS1TQUhYdUUtamlENVJSWjlSdUh6em1DLUpmUEdoajVjT2UtNjU1Rm0zbmZJei14ODFkNjI0WnBJWks3RUpyM2Y1ekV3MFZFSFk3ZlNobVR1akI2emZhWVhuWERWUFVx?oc=5",
-      "publisher": "Haberler.com",
+      "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhaczEyQ0Viem9jME1tWUMwNkt0RG1wcTNmZ2FadHRlN3FkVVItNjl6c3ZqOGc4aGk4TlFJYnVmWTFFOE13ajgzay1uZU93SGR1SzBFYjUydDQ4Wl9qU1BxOHU1Wm9DazRMaW9yNmc0TXVJeTYxakdRVEthQmRMVHJEeGFsbk5KOHBKb3JyaFR5bHVZaHdmR3A4TQ?oc=5",
+      "publisher": "Oyun Günlüğü",
       "published": "2026-11-19",
       "discovery": "Gaming reports"
     },
     {
-      "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhaczEyQ0Viem9jME1tWUMwNkt0RG1wcTNmZ2FadHRlN3FkVVItNjl6c3ZqOGc4aGk4TlFJYnVmWTFFOE13ajgzay1uZU93SGR1SzBFYjUydDQ4Wl9qU1BxOHU1Wm9DazRMaW9yNmc0TXVJeTYxakdRVEthQmRMVHJEeGFsbk5KOHBKb3JyaFR5bHVZaHdmR3A4TQ?oc=5",
-      "publisher": "Oyun Günlüğü",
+      "title": "The 13-year wait is over! GTA 6 achieved a record score on its first day. - Haberler.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSy1HamZRaFIteXByUnZGaTdPR0xNSmVZS3BoX0QwZUNUQS1TQUhYdUUtamlENVJSWjlSdUh6em1DLUpmUEdoajVjT2UtNjU1Rm0zbmZJei14ODFkNjI0WnBJWks3RUpyM2Y1ekV3MFZFSFk3ZlNobVR1akI2emZhWVhuWERWUFVx?oc=5",
+      "publisher": "Haberler.com",
       "published": "2026-11-19",
       "discovery": "Gaming reports"
     },
@@ -249,19 +242,18 @@
       "discovery": "Jason and Lucia"
     },
     {
+      "title": "GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RFZqcFBUTkttLWx2UFNGLUVBejdJUWdqRkdOOUhkY3hXLXBSQmxUbEFjNi05dmlxSkdnMnNZNmdLYXZGY0g2QUNlcXBERzdsb3Y5ODZZLWlTaHpIdjJYbFhxS2VQOEU?oc=5",
+      "publisher": "PlayDayOne",
+      "published": "2026-11-19",
+      "discovery": "Jason and Lucia"
+    },
+    {
       "title": "Can you actually be gay in Grand Theft Auto VI? - PinkNews",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbVVuVDNERWN3eW1pWDViSkZsaVBlNnBSdFUyTEdlZk9SLUYwRUxGY2Z2UGZ0czAtalF6NVF1QURuUmJIVjhsZTl2MHM4YXlRN0ZBRXZNTEVfVjZqQ0NmdDhSMkoyeDdYa3lZcFlhd1lFZjFXYkVBbGkwb2ZIdEVqdmdMbEYyRnFEdVZJ?oc=5",
       "publisher": "PinkNews",
       "published": "2026-11-19",
       "discovery": "Jason and Lucia"
-    },
-    {
-      "title": "Grand Theft Auto VI Error Troubleshooting - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEtja01IMlNaR2w4RFZKemFrOEpWY2RaSkJ2RjlIcjliV3hCSGYzUXFNVC1ESWV0TkE1QWZjcjVEZ3FTeERKRTEwOWlxcVdsWXozTnIzSElldXFHVnluUDlDSUNBdnRSN2tKR2wxZDRoaDYxTmpxZDloT01wbjN6YVpCVWJtYVlhb0ZDODczVjBLUE9jMGEwWVBFQmhqNHRtQ0dfT1Z0Wktkd0k?oc=5",
-      "publisher": "Rockstar Games",
-      "published": "2026-11-18",
-      "discovery": "Rockstar site search",
-      "publisher_url": "https://support.rockstargames.com"
     },
     {
       "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
