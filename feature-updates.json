@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:32:26+00:00",
+  "updated": "2026-12-20T21:43:29+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -84,6 +84,15 @@
       "published": "2026-11-20"
     },
     {
+      "topic": "technology",
+      "title": "Critics Say GTA 6 Is Rockstar's Best Game yet Despite Pacing Issues and 30fps Lock - Yahoo",
+      "summary": "Headline reported by Yahoo Tech: Critics Say GTA 6 Is Rockstar's Best Game yet Despite Pacing Issues and 30fps Lock - Yahoo Tech",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd3k5enQ2WjQzM2xFT2FTaXBDcHZnR1h4TXAxWXdZeDRyOS1YWEotcmNKMnFsWTFHdk9GbVlnVXVzSnA2cjFNdUNJT3dTSFBNNE9YM19xMl9IUHVCMUNEZUwxemdGWHZlaUtqaG9lTG03enpSZ29WeU80cHRFYTdUenlwRG1DR21nQVE?oc=5",
+      "source_title": "Yahoo Tech: Critics Say GTA 6 Is Rockstar's Best Game yet Despite Pacing Issues and 30fps Lock - Yahoo Tech",
+      "published": "2026-11-19"
+    },
+    {
       "topic": "world",
       "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
       "summary": "Headline reported by Oyun Günlüğü: Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
@@ -99,15 +108,6 @@
       "status": "reported",
       "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHZEdBZkxMT3JieFRiY0tXbld4d2hKdGF0RU9XUHpqTzlHT042eHJSdy1ib3hxcEl0YnJQbU40bktrLXVqR1U5bHduUnVDcGdhR1ptaW54OFJYLW9CaWU2aENGNXNKRlBNMkw4Z1Z4NTFRZ2JW?oc=5",
       "source_title": "Red Bull: GTA 6: Jason and Lucia's unique abilities explained - Red Bull",
-      "published": "2026-11-19"
-    },
-    {
-      "topic": "story",
-      "title": "GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
-      "summary": "Headline reported by PlayDayOne: GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RFZqcFBUTkttLWx2UFNGLUVBejdJUWdqRkdOOUhkY3hXLXBSQmxUbEFjNi05dmlxSkdnMnNZNmdLYXZGY0g2QUNlcXBERzdsb3Y5ODZZLWlTaHpIdjJYbFhxS2VQOEU?oc=5",
-      "source_title": "PlayDayOne: GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
       "published": "2026-11-19"
     }
   ],
@@ -185,13 +185,6 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA 6 PS5 Crash, Error CE-108255-1 and Fixes - Meteora Web",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSTNNNnpzR0Nscm1VOUc0NS12eWYxYzV6bHNvaEktMkI5MG80Yjl6QlN2a2xpSGRSVUZQTzFFMkRKRGtoU2hGMklWbTBmMDhOMmZLcnVxYkJWUkRIMkRVZjFsRDA2RU4wUGZTd01wSkRwdGVCWEVXNTNwWFkzdkppSW51MEt4Q211NG9nX0tQdm1SUGJnX3JzVjdSMmxNWDZnb2xfZ0UxM282eUFCRVlMcXlUdXlKUEls?oc=5",
-      "publisher": "Meteora Web",
-      "published": "2026-11-21",
-      "discovery": "Gaming reports"
-    },
-    {
       "title": "GTA 6 debuts at 99 on Metacritic, tying Ocarina of Time’s all-time record - GamesHub",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDluQ2FoX1ZoMFhZWi1RT0JaVnR0eUstMDZSRVIwRGF4WEFqWGNocEhlNFFzWU1PMFBQMmJwS0NPbjBNUkNUY1lGbDcwSC1jVUN2Vy1paTRsMVBHQ2RqQ2ppUU4xQU1TUFpDVmVQNWdsUW9aTl8yblJ6cEZPd25XRVE0OUctcF81VnNaZ2FhRVN1bU0?oc=5",
       "publisher": "GamesHub",
@@ -221,6 +214,13 @@
       "publisher_url": "https://www.rockstargames.com"
     },
     {
+      "title": "Critics Say GTA 6 Is Rockstar's Best Game yet Despite Pacing Issues and 30fps Lock - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd3k5enQ2WjQzM2xFT2FTaXBDcHZnR1h4TXAxWXdZeDRyOS1YWEotcmNKMnFsWTFHdk9GbVlnVXVzSnA2cjFNdUNJT3dTSFBNNE9YM19xMl9IUHVCMUNEZUwxemdGWHZlaUtqaG9lTG03enpSZ29WeU80cHRFYTdUenlwRG1DR21nQVE?oc=5",
+      "publisher": "Yahoo Tech",
+      "published": "2026-11-19",
+      "discovery": "Gaming reports"
+    },
+    {
       "title": "'Grand Theft Auto 6' Receives Near-Universal Acclaim From Critics, Scores 99 on Metacritic - The Hollywood Reporter India",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVWxUakNIUjNtM2dfZ29MNjUxa3FfUm5nSXQyLVRsYzhsV05uMU44Y3ZhMzdneEZvQTZvLWx4U2hNdTFVRm1NcUdUTUNidjYwRmpHaVo3YnJEbnhwSXQ0RFlYa1VreXBtT2hVMWE2SW0yX2l0QlVzTTI2Ql83TnhIYzgydXVXYlQwZGhxMklBMWdoc3U1Q05Pdi1RN1dMS1YxLUZoQUlIQXhvaXItYnpNdWdPT3ltbFlvX1lLcUxKZXk2Tm9xRlljdlFQcGhzV2pJSzNmY296M2d6alnSAegBQVVfeXFMTUU2VGNCX0NVZmQ4b2QxdE1WcE5oRzQzcjZ4dXRFSEJob1dRWFItVTlHS3RneXdXcER3a2VoMWNwMzliOXI0V3RLbGZBdmFHdnJHS0hlMWtfdXNZMWNIOTRaWFZ0Mm9NYlNuNXRqbjVUNjBZOEJjV0t6blFnVGRMQWNtd3J5LUdDTk1iSUtEM2JRdjluNjNqeFJZTHNYd2JvZ2JLWVpCdW1fTFltNFBURnE0bjNtZWt2VFZic1FCNVhMVlkzaHNtU0dBUC14UnBlY21xcFRGOFJsVnFQeDA2cUdSa0tYMWd1Sg?oc=5",
       "publisher": "The Hollywood Reporter India",
@@ -231,6 +231,13 @@
       "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhaczEyQ0Viem9jME1tWUMwNkt0RG1wcTNmZ2FadHRlN3FkVVItNjl6c3ZqOGc4aGk4TlFJYnVmWTFFOE13ajgzay1uZU93SGR1SzBFYjUydDQ4Wl9qU1BxOHU1Wm9DazRMaW9yNmc0TXVJeTYxakdRVEthQmRMVHJEeGFsbk5KOHBKb3JyaFR5bHVZaHdmR3A4TQ?oc=5",
       "publisher": "Oyun Günlüğü",
+      "published": "2026-11-19",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "The 13-year wait is over! GTA 6 achieved a record score on its first day. - Haberler.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSy1HamZRaFIteXByUnZGaTdPR0xNSmVZS3BoX0QwZUNUQS1TQUhYdUUtamlENVJSWjlSdUh6em1DLUpmUEdoajVjT2UtNjU1Rm0zbmZJei14ODFkNjI0WnBJWks3RUpyM2Y1ekV3MFZFSFk3ZlNobVR1akI2emZhWVhuWERWUFVx?oc=5",
+      "publisher": "Haberler.com",
       "published": "2026-11-19",
       "discovery": "Gaming reports"
     },
@@ -256,11 +263,12 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "GTA 6 Review Roundup – Grand Theft Auto VI Is Now The Highest Rated Game Of All Time - VICE",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTdm0tWGYyUDNaTm9fYXp6QjNGN2s4UmhtMTBXZ0RROU13T2IydkZpWjYxb2lsREE1Yk91cWxjRDUxaG1xR09oQjMzRDlWUkZfZkxLcjF4S0lGdDlQSlNZTi1iaw?oc=5",
-      "publisher": "VICE",
+      "title": "Grand Theft Auto VI Error Troubleshooting - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEtja01IMlNaR2w4RFZKemFrOEpWY2RaSkJ2RjlIcjliV3hCSGYzUXFNVC1ESWV0TkE1QWZjcjVEZ3FTeERKRTEwOWlxcVdsWXozTnIzSElldXFHVnluUDlDSUNBdnRSN2tKR2wxZDRoaDYxTmpxZDloT01wbjN6YVpCVWJtYVlhb0ZDODczVjBLUE9jMGEwWVBFQmhqNHRtQ0dfT1Z0Wktkd0k?oc=5",
+      "publisher": "Rockstar Games",
       "published": "2026-11-18",
-      "discovery": "Gaming reports"
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://support.rockstargames.com"
     },
     {
       "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
@@ -270,9 +278,9 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA 6 Review Roundup: 99 on Metacritic and 118 Perfect Scores - TechPowerUp",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVFuWlZ1T01hSUJvdG40a0JPSS1xeHpzSDNlUnBzbkRxdnJfdGQ0VVU3RzNmeUZ5T00tQkx5RS1SejBrTWdqVmRWRkQxRWdTVFVXbHYyQmxfS2VLMFJfNHBPRVVCRC1IZHFqTXVSSHVwZHpNSFhOczRVcmtLd3U1SWN0WnhNQ3ZuRWlXM1dyR1E2bHczeVpCM1MwRdIBoAFBVV95cUxPQ0psclpCelZSWVVKdERRbVJmT1Z1UkZVQkNuWFlzRWlmQXg1WV96bkhjaXlKRkw5T0tlM1lrSFMyMjczZS1vZTZqVm0wMWhJV2E4VFh6LUcwMjVjWE9MRVZIQWhvSmZjZzlRVk9QaXZKM1hRdjRpRU54S3dZTTJ5YmFIZ1RPbXZoVkw4RXdZR2FXZzNGYk94YlBwSDBUWVAw?oc=5",
-      "publisher": "TechPowerUp",
+      "title": "GTA 6 Review Roundup – Grand Theft Auto VI Is Now The Highest Rated Game Of All Time - VICE",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTdm0tWGYyUDNaTm9fYXp6QjNGN2s4UmhtMTBXZ0RROU13T2IydkZpWjYxb2lsREE1Yk91cWxjRDUxaG1xR09oQjMzRDlWUkZfZkxLcjF4S0lGdDlQSlNZTi1iaw?oc=5",
+      "publisher": "VICE",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
     },
