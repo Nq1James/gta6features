@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:11:29+00:00",
+  "updated": "2026-12-23T13:58:22+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -49,15 +49,6 @@
     },
     {
       "topic": "story",
-      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment hi",
-      "summary": "Headline reported by TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
-      "source_title": "TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "published": "2026-11-21"
-    },
-    {
-      "topic": "story",
       "title": "GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your",
       "summary": "Headline reported by WKMG: GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your Weekend Plans - WKMG",
       "status": "reported",
@@ -85,15 +76,6 @@
     },
     {
       "topic": "story",
-      "title": "GTA 6: Jason and Lucia's unique abilities explained - Red Bull",
-      "summary": "Headline reported by Red Bull: GTA 6: Jason and Lucia's unique abilities explained - Red Bull",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHZEdBZkxMT3JieFRiY0tXbld4d2hKdGF0RU9XUHpqTzlHT042eHJSdy1ib3hxcEl0YnJQbU40bktrLXVqR1U5bHduUnVDcGdhR1ptaW54OFJYLW9CaWU2aENGNXNKRlBNMkw4Z1Z4NTFRZ2JW?oc=5",
-      "source_title": "Red Bull: GTA 6: Jason and Lucia's unique abilities explained - Red Bull",
-      "published": "2026-11-19"
-    },
-    {
-      "topic": "story",
       "title": "GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
       "summary": "Headline reported by PlayDayOne: GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
       "status": "reported",
@@ -109,12 +91,28 @@
       "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4MGtEekoxNmxYZ3FGZXJZUlNqb3ZHemE0VThkREdEY0lmelFLeFhOY05KZ0hRLXF5R1dubHNQYmx0ZHo2Unc0YXhidE1rLUZ0blBRZ2o5bmo1QzJKRGVJSENZVktwT05VWktxVzkwYzJEdW1uLXI5aTJITQ?oc=5",
       "source_title": "Esports.gg: GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "published": "2026-11-18"
+    },
+    {
+      "topic": "world",
+      "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - Ko",
+      "summary": "Headline reported by KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHlUdEJLendPUjJ2MGJSMGdCeG9ONUN4Z1pONWZFRnJaM0w0Wmh3ZjFybWFfU3ExdFdqWkl6ZlhwTTQwRmdLSUU3NnVxSlNITnVEa0p5UUcxVE5mcjhGbzNLYnFUd2cya0RPMXF3OWlUbkN0TTdBdnRkdnZhTll3YzZ4LTJlWnVQSjAybzBiN3lMUnRoOE9PbzhiZTczRmhSdnlzY0Q4YnhNN1VwdGdPdDBhd3NyYjVHc19WVG50OWNWWVE?oc=5",
+      "source_title": "KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
+      "published": "2026-11-18"
     }
   ],
   "sources": [
     {
+      "title": "GTA 6: 99 Metascore vs 5.6 User Score on Metacritic - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYTViamQzR3VvNFhxTkxjekJGX1ZadTV2eERqREJVaTJLblEtcFpDeHRvNl9WcjJGNEVKODVZYXpOWHc2d3Y0QnliclFTV0I5d1R4eTg0QjdmaFVrbzN4dVpHWlI4Q2I0Y3ZmTWpLeno5VmJZUm1fTQ?oc=5",
+      "publisher": "shattered.io",
+      "published": "2026-12-21",
+      "discovery": "Gaming reports"
+    },
+    {
       "title": "Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXNlYUM5MlY2cE42dGVWR2ZuSnJmNER0YjJ0MVZGTGJuNmF5Ykg5bDNPcHhOU296RUNpNFgyR3NGNzYxWHJ1UW9Kd1IyNWFsbXc4OVdmUmJxYXRFamN1ZVktV1RyT3NybWVaRWFRWWpBcjRpVEMwVWFpQ2VYcUtUbmFEVHpRS1JBUkxkRHJxS2h4V2xMcHdDNlBmaWFZcjBkbTRIdVNKZkxXRWw3OXZ5X001R2s2UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUkFDall0cDh6SlVrZ0cwa3dCdUhlc1JJM1FaaXdab29lR0otOXR2ZVZXeTJsdFVNcnBmSGwxWVY2akI0ZS1PZ1FZU2RxcTR1TXR0TEpTeDd6cGNEd3FSSXZ3OW8wdUpLUWFwaXQ1QVJfMnc0Nmt1ZkxlaGZ6ZnktY3hUUWRseHZXT1hyT1hnZk9CVkRQYXJQbzlfbEQ1RWhVZm5mMUJ4N1pXcXpFS2Z2dU9qT1JWZENCTUJmSlRxenlhLXhRSDQ0TVloUm5PT2lz?oc=5",
       "publisher": "Rockstar Games",
       "published": "2026-12-11",
       "discovery": "Rockstar site search",
@@ -150,13 +148,6 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "GTA 6: 99 Metascore vs 5.6 User Score on Metacritic - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYTViamQzR3VvNFhxTkxjekJGX1ZadTV2eERqREJVaTJLblEtcFpDeHRvNl9WcjJGNEVKODVZYXpOWHc2d3Y0QnliclFTV0I5d1R4eTg0QjdmaFVrbzN4dVpHWlI4Q2I0Y3ZmTWpLeno5VmJZUm1fTQ?oc=5",
-      "publisher": "shattered.io",
-      "published": "2026-11-25",
-      "discovery": "Gaming reports"
-    },
-    {
       "title": "Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over - PCMag",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2tQczRLWWR4Wng1empGeHBXQWZEWmx6c3JNOGlDSVVWOXRaMGFMLVNKcmEtWnBQMDlCZ3B3dUtvUmJhVVVsQmM4bE1WbEUwVW9lSVcwSUE4ZWh6bmtLRUlQdHBSRHBKMF95bmxoUm8wV01FUGluUXZ2ODhtMmxRYnlRRmp3T0JGTUl6dVZHY2tFbEhuMVB2T0lJa3pYb0drcmc?oc=5",
       "publisher": "PCMag",
@@ -169,13 +160,6 @@
       "publisher": "www.techtimes.co.uk",
       "published": "2026-11-22",
       "discovery": "Jason and Lucia"
-    },
-    {
-      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
-      "publisher": "TechSpot",
-      "published": "2026-11-21",
-      "discovery": "Gaming reports"
     },
     {
       "title": "GTA 6 debuts at 99 on Metacritic, tying Ocarina of Time’s all-time record - GamesHub",
@@ -214,13 +198,6 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhaczEyQ0Viem9jME1tWUMwNkt0RG1wcTNmZ2FadHRlN3FkVVItNjl6c3ZqOGc4aGk4TlFJYnVmWTFFOE13ajgzay1uZU93SGR1SzBFYjUydDQ4Wl9qU1BxOHU1Wm9DazRMaW9yNmc0TXVJeTYxakdRVEthQmRMVHJEeGFsbk5KOHBKb3JyaFR5bHVZaHdmR3A4TQ?oc=5",
-      "publisher": "Oyun Günlüğü",
-      "published": "2026-11-19",
-      "discovery": "Gaming reports"
-    },
-    {
       "title": "The 13-year wait is over! GTA 6 achieved a record score on its first day. - Haberler.com",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSy1HamZRaFIteXByUnZGaTdPR0xNSmVZS3BoX0QwZUNUQS1TQUhYdUUtamlENVJSWjlSdUh6em1DLUpmUEdoajVjT2UtNjU1Rm0zbmZJei14ODFkNjI0WnBJWks3RUpyM2Y1ekV3MFZFSFk3ZlNobVR1akI2emZhWVhuWERWUFVx?oc=5",
       "publisher": "Haberler.com",
@@ -228,11 +205,11 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA 6: Jason and Lucia's unique abilities explained - Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHZEdBZkxMT3JieFRiY0tXbld4d2hKdGF0RU9XUHpqTzlHT042eHJSdy1ib3hxcEl0YnJQbU40bktrLXVqR1U5bHduUnVDcGdhR1ptaW54OFJYLW9CaWU2aENGNXNKRlBNMkw4Z1Z4NTFRZ2JW?oc=5",
-      "publisher": "Red Bull",
+      "title": "Everything we know about GTA 6: Price, map, reviews and more - Oyun Günlüğü",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLXhaczEyQ0Viem9jME1tWUMwNkt0RG1wcTNmZ2FadHRlN3FkVVItNjl6c3ZqOGc4aGk4TlFJYnVmWTFFOE13ajgzay1uZU93SGR1SzBFYjUydDQ4Wl9qU1BxOHU1Wm9DazRMaW9yNmc0TXVJeTYxakdRVEthQmRMVHJEeGFsbk5KOHBKb3JyaFR5bHVZaHdmR3A4TQ?oc=5",
+      "publisher": "Oyun Günlüğü",
       "published": "2026-11-19",
-      "discovery": "Jason and Lucia"
+      "discovery": "Gaming reports"
     },
     {
       "title": "GTA 6 Relationship Guide: How Jason and Lucia’s Romance Works - PlayDayOne",
@@ -281,6 +258,13 @@
       "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHlUdEJLendPUjJ2MGJSMGdCeG9ONUN4Z1pONWZFRnJaM0w0Wmh3ZjFybWFfU3ExdFdqWkl6ZlhwTTQwRmdLSUU3NnVxSlNITnVEa0p5UUcxVE5mcjhGbzNLYnFUd2cya0RPMXF3OWlUbkN0TTdBdnRkdnZhTll3YzZ4LTJlWnVQSjAybzBiN3lMUnRoOE9PbzhiZTczRmhSdnlzY0Q4YnhNN1VwdGdPdDBhd3NyYjVHc19WVG50OWNWWVE?oc=5",
       "publisher": "KotaWorld",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA VI goes live in a bit, becomes Metacritic's highest-rated game of all time - GIZGUIDE",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nZy02djBOUnJub2RWb0k1ZXhXX0hQMl9lbkVVbmJWQXh1blY3ZkV2NG5wUlJzUHJIY0IxYW1PNjdNNHpqMzNwUGcwNFdJOFVHMUt5SmNfV2liVnplUGFKNmVEUXR1RW1vOVVKZzJZZC1pSFltcVNQZURBZTltUQ?oc=5",
+      "publisher": "GIZGUIDE",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
     },
