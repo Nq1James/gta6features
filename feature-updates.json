@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-23T23:10:25+00:00",
+  "updated": "2026-12-24T06:18:18+00:00",
   "mode": "source-monitoring",
   "updates": [
+    {
+      "topic": "story",
+      "title": "Playing Jason and Lucia's relationship at its lowest level in GTA 6 has some pretty grim c",
+      "summary": "Headline reported by The Tab: Playing Jason and Lucia's relationship at its lowest level in GTA 6 has some pretty grim consequences - The Tab",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVWo4UGhseE9FT09EamZvc1U0YU1CdTg3aTY3aHhSOW9HTGw1WldYd255THpjaF8wbF95Z3dUcEVXSVBBcWxPdjlLVWJjcWMteHk2NUM3NEN5S281NEt4dFotYjl0S1VYejF0bUdESXZpODJ2ZWhtMmduVFN4OXZhYzhXcmtUVnR4bVp3ZUhoWl9lUjB1RDJmSU42clRyOU1VU3A1ZVBJVUhpQ3JiM1FxdzZIUmtKM1JKUm9Ra1ljdWRvZW80WEJidVVn?oc=5",
+      "source_title": "The Tab: Playing Jason and Lucia's relationship at its lowest level in GTA 6 has some pretty grim consequences - The Tab",
+      "published": "2026-12-02"
+    },
     {
       "topic": "story",
       "title": "GTA 6 romance isn’t cheating, but highlights a common issue in real relationships - The Co",
@@ -10,15 +19,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3hQbEJVb3N4eTlOS3Y3SHBJWG9OQTNtOEtSXzNNQkN2d1ZrT3dRbXR4RktQbktyY2RDVjF4WEJyU3NCb1VGbUVESGVSUEdycy05Sl9UaUFOM0xQcnhya3ByRFczYVBvdVNUWDhUWmdHeERTNEZDSGhvYkdHMHFjc3RZSUhyOURXOFRqbG5QcUNPSnIxeUd3Nl9nNTIyd2xIZDBWeWdCVUxlV2p0UW9LRFNXRVM?oc=5",
       "source_title": "The Conversation: GTA 6 romance isn’t cheating, but highlights a common issue in real relationships - The Conversation",
       "published": "2026-11-30"
-    },
-    {
-      "topic": "story",
-      "title": "Specific decisions you make in GTA VI have consequences for the story… and the ending - Th",
-      "summary": "Headline reported by The Tab: Specific decisions you make in GTA VI have consequences for the story… and the ending - The Tab",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUVfTVAyTWFxVVR4WWFIbVJ2RlVuaElvcTREdmRKZlB5M09CY0NHdU1sTm1SYk5UVnVwS2VGeWJHU19rYklQbVNEck9uUGpjbGUtNTFyRXlmeXBuMXUyN0c1eUh1ZzhjRUJuZ0dmeGdKNEZTaThROTFZOURWN1hRUEFCNmhpZHhMWGhmd3ZOVXNSZTExWUZXX243b3R0WEtPMExScU5TQ1M2ZUt2bm5kbVRpTVA?oc=5",
-      "source_title": "The Tab: Specific decisions you make in GTA VI have consequences for the story… and the ending - The Tab",
-      "published": "2026-11-26"
     },
     {
       "topic": "story",
@@ -46,15 +46,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYktoVmpaMzhZQndGc0JxUXREeGpZVWNzMi04bDNPdGpDM1FxUy1wWGNKTW9BUmQ0OEZPN2hjV0FwZzVldEpYRl9Bb095MGJQcVBoOHZoNGx3S1k2elhxVWpSRjlmN25kMWwtMzZONkxVaTF1ZTFiUXFCV1FFWGZ4SnlaaGV5QkhrS1hDaXlDeTNkdDVPSEZXc2h4UktpM3R2aDBaWURmRDBxd0FXbVdhN2ozYmY?oc=5",
       "source_title": "eGamers.io: GTA 6 It’s a Date guide: one drink at the Courtyard Bar for a Jason and Lucia relationship boost - eGamers.io",
       "published": "2026-11-22"
-    },
-    {
-      "topic": "story",
-      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment hi",
-      "summary": "Headline reported by TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
-      "source_title": "TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "published": "2026-11-21"
     },
     {
       "topic": "story",
@@ -109,6 +100,15 @@
       "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4MGtEekoxNmxYZ3FGZXJZUlNqb3ZHemE0VThkREdEY0lmelFLeFhOY05KZ0hRLXF5R1dubHNQYmx0ZHo2Unc0YXhidE1rLUZ0blBRZ2o5bmo1QzJKRGVJSENZVktwT05VWktxVzkwYzJEdW1uLXI5aTJITQ?oc=5",
       "source_title": "Esports.gg: GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "published": "2026-11-18"
+    },
+    {
+      "topic": "world",
+      "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - Ko",
+      "summary": "Headline reported by KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHlUdEJLendPUjJ2MGJSMGdCeG9ONUN4Z1pONWZFRnJaM0w0Wmh3ZjFybWFfU3ExdFdqWkl6ZlhwTTQwRmdLSUU3NnVxSlNITnVEa0p5UUcxVE5mcjhGbzNLYnFUd2cya0RPMXF3OWlUbkN0TTdBdnRkdnZhTll3YzZ4LTJlWnVQSjAybzBiN3lMUnRoOE9PbzhiZTczRmhSdnlzY0Q4YnhNN1VwdGdPdDBhd3NyYjVHc19WVG50OWNWWVE?oc=5",
+      "source_title": "KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
+      "published": "2026-11-18"
     }
   ],
   "sources": [
@@ -136,17 +136,17 @@
       "publisher_url": "https://support.rockstargames.com"
     },
     {
+      "title": "Playing Jason and Lucia's relationship at its lowest level in GTA 6 has some pretty grim consequences - The Tab",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVWo4UGhseE9FT09EamZvc1U0YU1CdTg3aTY3aHhSOW9HTGw1WldYd255THpjaF8wbF95Z3dUcEVXSVBBcWxPdjlLVWJjcWMteHk2NUM3NEN5S281NEt4dFotYjl0S1VYejF0bUdESXZpODJ2ZWhtMmduVFN4OXZhYzhXcmtUVnR4bVp3ZUhoWl9lUjB1RDJmSU42clRyOU1VU3A1ZVBJVUhpQ3JiM1FxdzZIUmtKM1JKUm9Ra1ljdWRvZW80WEJidVVn?oc=5",
+      "publisher": "The Tab",
+      "published": "2026-12-02",
+      "discovery": "Jason and Lucia"
+    },
+    {
       "title": "GTA 6 romance isn’t cheating, but highlights a common issue in real relationships - The Conversation",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3hQbEJVb3N4eTlOS3Y3SHBJWG9OQTNtOEtSXzNNQkN2d1ZrT3dRbXR4RktQbktyY2RDVjF4WEJyU3NCb1VGbUVESGVSUEdycy05Sl9UaUFOM0xQcnhya3ByRFczYVBvdVNUWDhUWmdHeERTNEZDSGhvYkdHMHFjc3RZSUhyOURXOFRqbG5QcUNPSnIxeUd3Nl9nNTIyd2xIZDBWeWdCVUxlV2p0UW9LRFNXRVM?oc=5",
       "publisher": "The Conversation",
       "published": "2026-11-30",
-      "discovery": "Jason and Lucia"
-    },
-    {
-      "title": "Specific decisions you make in GTA VI have consequences for the story… and the ending - The Tab",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUVfTVAyTWFxVVR4WWFIbVJ2RlVuaElvcTREdmRKZlB5M09CY0NHdU1sTm1SYk5UVnVwS2VGeWJHU19rYklQbVNEck9uUGpjbGUtNTFyRXlmeXBuMXUyN0c1eUh1ZzhjRUJuZ0dmeGdKNEZTaThROTFZOURWN1hRUEFCNmhpZHhMWGhmd3ZOVXNSZTExWUZXX243b3R0WEtPMExScU5TQ1M2ZUt2bm5kbVRpTVA?oc=5",
-      "publisher": "The Tab",
-      "published": "2026-11-26",
       "discovery": "Jason and Lucia"
     },
     {
@@ -171,13 +171,6 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
-      "publisher": "TechSpot",
-      "published": "2026-11-21",
-      "discovery": "Gaming reports"
-    },
-    {
       "title": "GTA 6 debuts at 99 on Metacritic, tying Ocarina of Time’s all-time record - GamesHub",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDluQ2FoX1ZoMFhZWi1RT0JaVnR0eUstMDZSRVIwRGF4WEFqWGNocEhlNFFzWU1PMFBQMmJwS0NPbjBNUkNUY1lGbDcwSC1jVUN2Vy1paTRsMVBHQ2RqQ2ppUU4xQU1TUFpDVmVQNWdsUW9aTl8yblJ6cEZPd25XRVE0OUctcF81VnNaZ2FhRVN1bU0?oc=5",
       "publisher": "GamesHub",
@@ -199,8 +192,15 @@
       "discovery": "Jason and Lucia"
     },
     {
+      "title": "GTA 6 Players Complain About Running Errands and Building Furniture Instead of Committing Crimes - www.techtimes.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmpwcTJrUExRNWFrcWhDeTJrSGJlMDVfQmRjWDNVb0tYVzVxaDR1NlU2X09BczZZVWtpby1LVElNRnhRM3hFOHlmZnIxdHhFVFRqdWN4dG1TcVhyWWtZczBhMHZBNmRLOFFaZ1BwNktyVzBudFQyQXNPZUowZkcydTROaHAwYWVxU3hMVkUtNEMxX0xlZ1I5WUVB?oc=5",
+      "publisher": "www.techtimes.co.uk",
+      "published": "2026-11-20",
+      "discovery": "Jason and Lucia"
+    },
+    {
       "title": "Grand Theft Auto VI Now Available - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnk4bl94NVR3UzgzREk0eHBGZzhaMXMzbEd4aUdhYjZ2ZVI5b2RvOU9KX3dzUk9JQW5RbFVQTkozYzFVUjVLWWNydHdvTFNjbWttN3JOUGxiUjZ1RndsaXJQYVlnRWxXVW5GU0VlTDBOZ08zbDc3eFJvRlpubklBTi1LMndGcHNUUFE4S2g4UUpmRlBkaW8xdDhKWEhBZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUnhHdTZJaWYyMjRneVZBVFVaVktMVmYwamMtTmZDMHRfNDhXazdQTV82OW1nbnFGbzd4bWpoY1pKOF94TU9paGVtd1JQaFJBMjJCYzBpWV82Mk9BUWxWd1h4N3JaOFRiOUdVd3R5cll3aC1yVG00TDlmMEJHWG1abk1OMy1ObDV2YVJJNzlUSm5BZUY0OFc2Z0lkTmpqVlV1MGwwNnV6bXdQbjBCaV9lSDVoU3g3eko3Q1E?oc=5",
       "publisher": "Rockstar Games",
       "published": "2026-11-19",
       "discovery": "Rockstar site search",
@@ -281,6 +281,13 @@
       "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHlUdEJLendPUjJ2MGJSMGdCeG9ONUN4Z1pONWZFRnJaM0w0Wmh3ZjFybWFfU3ExdFdqWkl6ZlhwTTQwRmdLSUU3NnVxSlNITnVEa0p5UUcxVE5mcjhGbzNLYnFUd2cya0RPMXF3OWlUbkN0TTdBdnRkdnZhTll3YzZ4LTJlWnVQSjAybzBiN3lMUnRoOE9PbzhiZTczRmhSdnlzY0Q4YnhNN1VwdGdPdDBhd3NyYjVHc19WVG50OWNWWVE?oc=5",
       "publisher": "KotaWorld",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA VI goes live in a bit, becomes Metacritic's highest-rated game of all time - GIZGUIDE",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nZy02djBOUnJub2RWb0k1ZXhXX0hQMl9lbkVVbmJWQXh1blY3ZkV2NG5wUlJzUHJIY0IxYW1PNjdNNHpqMzNwUGcwNFdJOFVHMUt5SmNfV2liVnplUGFKNmVEUXR1RW1vOVVKZzJZZC1pSFltcVNQZURBZTltUQ?oc=5",
+      "publisher": "GIZGUIDE",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
     },
