@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:01:46+00:00",
+  "updated": "2026-12-26T06:07:45+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -46,15 +46,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYktoVmpaMzhZQndGc0JxUXREeGpZVWNzMi04bDNPdGpDM1FxUy1wWGNKTW9BUmQ0OEZPN2hjV0FwZzVldEpYRl9Bb095MGJQcVBoOHZoNGx3S1k2elhxVWpSRjlmN25kMWwtMzZONkxVaTF1ZTFiUXFCV1FFWGZ4SnlaaGV5QkhrS1hDaXlDeTNkdDVPSEZXc2h4UktpM3R2aDBaWURmRDBxd0FXbVdhN2ozYmY?oc=5",
       "source_title": "eGamers.io: GTA 6 It’s a Date guide: one drink at the Courtyard Bar for a Jason and Lucia relationship boost - eGamers.io",
       "published": "2026-11-22"
-    },
-    {
-      "topic": "story",
-      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment hi",
-      "summary": "Headline reported by TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
-      "source_title": "TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "published": "2026-11-21"
     },
     {
       "topic": "world",
@@ -109,6 +100,15 @@
       "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4MGtEekoxNmxYZ3FGZXJZUlNqb3ZHemE0VThkREdEY0lmelFLeFhOY05KZ0hRLXF5R1dubHNQYmx0ZHo2Unc0YXhidE1rLUZ0blBRZ2o5bmo1QzJKRGVJSENZVktwT05VWktxVzkwYzJEdW1uLXI5aTJITQ?oc=5",
       "source_title": "Esports.gg: GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "published": "2026-11-18"
+    },
+    {
+      "topic": "world",
+      "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - Ko",
+      "summary": "Headline reported by KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHlUdEJLendPUjJ2MGJSMGdCeG9ONUN4Z1pONWZFRnJaM0w0Wmh3ZjFybWFfU3ExdFdqWkl6ZlhwTTQwRmdLSUU3NnVxSlNITnVEa0p5UUcxVE5mcjhGbzNLYnFUd2cya0RPMXF3OWlUbkN0TTdBdnRkdnZhTll3YzZ4LTJlWnVQSjAybzBiN3lMUnRoOE9PbzhiZTczRmhSdnlzY0Q4YnhNN1VwdGdPdDBhd3NyYjVHc19WVG50OWNWWVE?oc=5",
+      "source_title": "KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
+      "published": "2026-11-18"
     }
   ],
   "sources": [
@@ -116,8 +116,24 @@
       "title": "GTA 6: 99 Metascore vs 5.6 User Score on Metacritic - shattered.io",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYTViamQzR3VvNFhxTkxjekJGX1ZadTV2eERqREJVaTJLblEtcFpDeHRvNl9WcjJGNEVKODVZYXpOWHc2d3Y0QnliclFTV0I5d1R4eTg0QjdmaFVrbzN4dVpHWlI4Q2I0Y3ZmTWpLeno5VmJZUm1fTQ?oc=5",
       "publisher": "shattered.io",
-      "published": "2026-12-21",
+      "published": "2026-12-23",
       "discovery": "Gaming reports"
+    },
+    {
+      "title": "Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXNlYUM5MlY2cE42dGVWR2ZuSnJmNER0YjJ0MVZGTGJuNmF5Ykg5bDNPcHhOU296RUNpNFgyR3NGNzYxWHJ1UW9Kd1IyNWFsbXc4OVdmUmJxYXRFamN1ZVktV1RyT3NybWVaRWFRWWpBcjRpVEMwVWFpQ2VYcUtUbmFEVHpRS1JBUkxkRHJxS2h4V2xMcHdDNlBmaWFZcjBkbTRIdVNKZkxXRWw3OXZ5X001R2s2UQ?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-12-11",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://www.rockstargames.com"
+    },
+    {
+      "title": "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S) - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3ltQkl4bXA2RjJlR05fa0Q0OWJkYU1tR0hJVjdyT0NwaEhJa1lhMzMtTjNjME5qZG5zWjRHcjY2SmZoWldNWjA5R3oteDVRQUlFS04xeGJFb0dRUlNBeEdYdGVab19GZThKbTF5TlRMbEo1S2JpZWlZZjhuVVhmMDlfc2d2VUlGSnZjbjdUNThkdDU3VjBhQ0VrWlktUlVRcTFEeC1sUnVDRlpiaFFxSkd3RzI1blRiZGt6MUlYX01Fems?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-12-08",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://support.rockstargames.com"
     },
     {
       "title": "GTA 6 romance isn’t cheating, but highlights a common issue in real relationships - The Conversation",
@@ -155,13 +171,6 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
-      "publisher": "TechSpot",
-      "published": "2026-11-21",
-      "discovery": "Gaming reports"
-    },
-    {
       "title": "GTA 6 debuts at 99 on Metacritic, tying Ocarina of Time’s all-time record - GamesHub",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDluQ2FoX1ZoMFhZWi1RT0JaVnR0eUstMDZSRVIwRGF4WEFqWGNocEhlNFFzWU1PMFBQMmJwS0NPbjBNUkNUY1lGbDcwSC1jVUN2Vy1paTRsMVBHQ2RqQ2ppUU4xQU1TUFpDVmVQNWdsUW9aTl8yblJ6cEZPd25XRVE0OUctcF81VnNaZ2FhRVN1bU0?oc=5",
       "publisher": "GamesHub",
@@ -181,6 +190,14 @@
       "publisher": "www.techtimes.co.uk",
       "published": "2026-11-20",
       "discovery": "Jason and Lucia"
+    },
+    {
+      "title": "Grand Theft Auto VI Now Available - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnk4bl94NVR3UzgzREk0eHBGZzhaMXMzbEd4aUdhYjZ2ZVI5b2RvOU9KX3dzUk9JQW5RbFVQTkozYzFVUjVLWWNydHdvTFNjbWttN3JOUGxiUjZ1RndsaXJQYVlnRWxXVW5GU0VlTDBOZ08zbDc3eFJvRlpubklBTi1LMndGcHNUUFE4S2g4UUpmRlBkaW8xdDhKWEhBZw?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-11-19",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://www.rockstargames.com"
     },
     {
       "title": "'Grand Theft Auto 6' Receives Near-Universal Acclaim From Critics, Scores 99 on Metacritic - The Hollywood Reporter India",
@@ -232,6 +249,14 @@
       "discovery": "Jason and Lucia"
     },
     {
+      "title": "Grand Theft Auto VI Error Troubleshooting - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEtja01IMlNaR2w4RFZKemFrOEpWY2RaSkJ2RjlIcjliV3hCSGYzUXFNVC1ESWV0TkE1QWZjcjVEZ3FTeERKRTEwOWlxcVdsWXozTnIzSElldXFHVnluUDlDSUNBdnRSN2tKR2wxZDRoaDYxTmpxZDloT01wbjN6YVpCVWJtYVlhb0ZDODczVjBLUE9jMGEwWVBFQmhqNHRtQ0dfT1Z0Wktkd0k?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2026-11-18",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://support.rockstargames.com"
+    },
+    {
       "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4MGtEekoxNmxYZ3FGZXJZUlNqb3ZHemE0VThkREdEY0lmelFLeFhOY05KZ0hRLXF5R1dubHNQYmx0ZHo2Unc0YXhidE1rLUZ0blBRZ2o5bmo1QzJKRGVJSENZVktwT05VWktxVzkwYzJEdW1uLXI5aTJITQ?oc=5",
       "publisher": "Esports.gg",
@@ -242,6 +267,13 @@
       "title": "GTA 6 Review Roundup – Grand Theft Auto VI Is Now The Highest Rated Game Of All Time - VICE",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTdm0tWGYyUDNaTm9fYXp6QjNGN2s4UmhtMTBXZ0RROU13T2IydkZpWjYxb2lsREE1Yk91cWxjRDUxaG1xR09oQjMzRDlWUkZfZkxLcjF4S0lGdDlQSlNZTi1iaw?oc=5",
       "publisher": "VICE",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA 6 Review Roundup: 99 on Metacritic and 118 Perfect Scores - TechPowerUp",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVFuWlZ1T01hSUJvdG40a0JPSS1xeHpzSDNlUnBzbkRxdnJfdGQ0VVU3RzNmeUZ5T00tQkx5RS1SejBrTWdqVmRWRkQxRWdTVFVXbHYyQmxfS2VLMFJfNHBPRVVCRC1IZHFqTXVSSHVwZHpNSFhOczRVcmtLd3U1SWN0WnhNQ3ZuRWlXM1dyR1E2bHczeVpCM1MwRdIBoAFBVV95cUxPQ0psclpCelZSWVVKdERRbVJmT1Z1UkZVQkNuWFlzRWlmQXg1WV96bkhjaXlKRkw5T0tlM1lrSFMyMjczZS1vZTZqVm0wMWhJV2E4VFh6LUcwMjVjWE9MRVZIQWhvSmZjZzlRVk9QaXZKM1hRdjRpRU54S3dZTTJ5YmFIZ1RPbXZoVkw4RXdZR2FXZzNGYk94YlBwSDBUWVAw?oc=5",
+      "publisher": "TechPowerUp",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
     },
