@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:07:45+00:00",
+  "updated": "2026-12-26T13:21:52+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -249,14 +249,6 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "Grand Theft Auto VI Error Troubleshooting - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbEtja01IMlNaR2w4RFZKemFrOEpWY2RaSkJ2RjlIcjliV3hCSGYzUXFNVC1ESWV0TkE1QWZjcjVEZ3FTeERKRTEwOWlxcVdsWXozTnIzSElldXFHVnluUDlDSUNBdnRSN2tKR2wxZDRoaDYxTmpxZDloT01wbjN6YVpCVWJtYVlhb0ZDODczVjBLUE9jMGEwWVBFQmhqNHRtQ0dfT1Z0Wktkd0k?oc=5",
-      "publisher": "Rockstar Games",
-      "published": "2026-11-18",
-      "discovery": "Rockstar site search",
-      "publisher_url": "https://support.rockstargames.com"
-    },
-    {
       "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4MGtEekoxNmxYZ3FGZXJZUlNqb3ZHemE0VThkREdEY0lmelFLeFhOY05KZ0hRLXF5R1dubHNQYmx0ZHo2Unc0YXhidE1rLUZ0blBRZ2o5bmo1QzJKRGVJSENZVktwT05VWktxVzkwYzJEdW1uLXI5aTJITQ?oc=5",
       "publisher": "Esports.gg",
@@ -288,6 +280,13 @@
       "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHlUdEJLendPUjJ2MGJSMGdCeG9ONUN4Z1pONWZFRnJaM0w0Wmh3ZjFybWFfU3ExdFdqWkl6ZlhwTTQwRmdLSUU3NnVxSlNITnVEa0p5UUcxVE5mcjhGbzNLYnFUd2cya0RPMXF3OWlUbkN0TTdBdnRkdnZhTll3YzZ4LTJlWnVQSjAybzBiN3lMUnRoOE9PbzhiZTczRmhSdnlzY0Q4YnhNN1VwdGdPdDBhd3NyYjVHc19WVG50OWNWWVE?oc=5",
       "publisher": "KotaWorld",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA 6 hits 99 on Metacritic as critics hail an all-time great - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9raWlkR1dpSWtsOTIzYS1uQmdRRGlTelBWZHAxaTJOYXltOEdoTDM2bGUtdmxDVUV4YkdHWkR1X2ZaNVZjQ0Q4?oc=5",
+      "publisher": "Digg",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
     }
