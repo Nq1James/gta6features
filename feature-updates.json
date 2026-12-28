@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:52:00+00:00",
+  "updated": "2026-12-28T22:37:38+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -18,15 +18,6 @@
       "status": "reported",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUVfTVAyTWFxVVR4WWFIbVJ2RlVuaElvcTREdmRKZlB5M09CY0NHdU1sTm1SYk5UVnVwS2VGeWJHU19rYklQbVNEck9uUGpjbGUtNTFyRXlmeXBuMXUyN0c1eUh1ZzhjRUJuZ0dmeGdKNEZTaThROTFZOURWN1hRUEFCNmhpZHhMWGhmd3ZOVXNSZTExWUZXX243b3R0WEtPMExScU5TQ1M2ZUt2bm5kbVRpTVA?oc=5",
       "source_title": "The Tab: Specific decisions you make in GTA VI have consequences for the story… and the ending - The Tab",
-      "published": "2026-11-26"
-    },
-    {
-      "topic": "story",
-      "title": "GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
-      "summary": "Headline reported by nss g-club: GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFgyVVRVZEpjNGxNU0FvYXQtN0lNd1RTZnY5Q05HR0VMaEpORUZtcEo1VF9DRlA2TXcycUFmRzRCQWxCcU13YWprdGdES1pWekNZc0dValFtaFJVYlA5VTJGdlZtSzVTWTkwcUgxM2dtbnpla2hGUFMtRmN0RnB5LTFKaEtCVTc0eHAyWkxEY3hmZldzak9zS2pDYzB4LTg?oc=5",
-      "source_title": "nss g-club: GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
       "published": "2026-11-26"
     },
     {
@@ -55,6 +46,15 @@
       "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
       "source_title": "TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
       "published": "2026-11-21"
+    },
+    {
+      "topic": "story",
+      "title": "GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your",
+      "summary": "Headline reported by WKMG: GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your Weekend Plans - WKMG",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRlSXR0eUo1TnJQSDc5dThnVUVKbE5jWnBjN0s4STJBampBNUl2MHh2VTVaN2hQd0NGNmZROVlrY2k1c3RKekdrSG1MNDJOcTNTVUgxRHYyYU9SV25wamctQy1NS2lvQTdWLWNZczV6bFdyXzRNM2hidHBmMEhQWVZ0Rm9kZXRyNFBJeE91anJNOVpOOGdpa2U2WGsxd0xGQ0xMSklIWmFWYUJWSDgtOFNsRGRBblR5bzZQVGN2d1VvOC1mUUd4RF9BdFBkVFNrMHRTM1FfbVZTTENUSjh3QUtkQVozdw?oc=5",
+      "source_title": "WKMG: GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your Weekend Plans - WKMG",
+      "published": "2026-11-20"
     },
     {
       "topic": "world",
@@ -93,21 +93,21 @@
       "published": "2026-11-19"
     },
     {
+      "topic": "story",
+      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum ",
+      "summary": "Headline reported by GAMINGbible: GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
+      "source_title": "GAMINGbible: GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "published": "2026-11-19"
+    },
+    {
       "topic": "activities",
       "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "summary": "Headline reported by Esports.gg: GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "status": "reported",
       "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4MGtEekoxNmxYZ3FGZXJZUlNqb3ZHemE0VThkREdEY0lmelFLeFhOY05KZ0hRLXF5R1dubHNQYmx0ZHo2Unc0YXhidE1rLUZ0blBRZ2o5bmo1QzJKRGVJSENZVktwT05VWktxVzkwYzJEdW1uLXI5aTJITQ?oc=5",
       "source_title": "Esports.gg: GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
-      "published": "2026-11-18"
-    },
-    {
-      "topic": "world",
-      "title": "GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - Ko",
-      "summary": "Headline reported by KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHlUdEJLendPUjJ2MGJSMGdCeG9ONUN4Z1pONWZFRnJaM0w0Wmh3ZjFybWFfU3ExdFdqWkl6ZlhwTTQwRmdLSUU3NnVxSlNITnVEa0p5UUcxVE5mcjhGbzNLYnFUd2cya0RPMXF3OWlUbkN0TTdBdnRkdnZhTll3YzZ4LTJlWnVQSjAybzBiN3lMUnRoOE9PbzhiZTczRmhSdnlzY0Q4YnhNN1VwdGdPdDBhd3NyYjVHc19WVG50OWNWWVE?oc=5",
-      "source_title": "KotaWorld: GTA 6 launches with 99 on Metacritic: it’s among the most acclaimed games of all time - KotaWorld",
       "published": "2026-11-18"
     }
   ],
@@ -139,13 +139,6 @@
       "title": "Specific decisions you make in GTA VI have consequences for the story… and the ending - The Tab",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUVfTVAyTWFxVVR4WWFIbVJ2RlVuaElvcTREdmRKZlB5M09CY0NHdU1sTm1SYk5UVnVwS2VGeWJHU19rYklQbVNEck9uUGpjbGUtNTFyRXlmeXBuMXUyN0c1eUh1ZzhjRUJuZ0dmeGdKNEZTaThROTFZOURWN1hRUEFCNmhpZHhMWGhmd3ZOVXNSZTExWUZXX243b3R0WEtPMExScU5TQ1M2ZUt2bm5kbVRpTVA?oc=5",
       "publisher": "The Tab",
-      "published": "2026-11-26",
-      "discovery": "Jason and Lucia"
-    },
-    {
-      "title": "GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFgyVVRVZEpjNGxNU0FvYXQtN0lNd1RTZnY5Q05HR0VMaEpORUZtcEo1VF9DRlA2TXcycUFmRzRCQWxCcU13YWprdGdES1pWekNZc0dValFtaFJVYlA5VTJGdlZtSzVTWTkwcUgxM2dtbnpla2hGUFMtRmN0RnB5LTFKaEtCVTc0eHAyWkxEY3hmZldzak9zS2pDYzB4LTg?oc=5",
-      "publisher": "nss g-club",
       "published": "2026-11-26",
       "discovery": "Jason and Lucia"
     },
@@ -185,11 +178,11 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA 6 Is Finally Here and Lives Up to the Hype: First Reactions and Discoveries - ADV - IGN Nordic",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOHZXNEo1MWVTYno1RVBucmtkYVdCcmRJUUxUcVlWZk1SZFRDT0pVRVZKWkNsVWZ6WGl4dGtHLVFGMk9KWnBfZXo2LS1VM016THFneEQyWGNLNVlGdkxKZlR2M0xDel94NnNPRWNsYmU4TG5zcGRaUnl3NlBYbFNUX0R1VnUwdFdUUnFaYVIyclB3N2ZJZ3BFTVRUeTlwd1JuMGp5X2dBNTV0UVBtdDl2ZndvVjByQWN3YWlUbjRoMXM3dXFqVFVaVWVibEY?oc=5",
-      "publisher": "IGN Nordic",
+      "title": "GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your Weekend Plans - WKMG",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRlSXR0eUo1TnJQSDc5dThnVUVKbE5jWnBjN0s4STJBampBNUl2MHh2VTVaN2hQd0NGNmZROVlrY2k1c3RKekdrSG1MNDJOcTNTVUgxRHYyYU9SV25wamctQy1NS2lvQTdWLWNZczV6bFdyXzRNM2hidHBmMEhQWVZ0Rm9kZXRyNFBJeE91anJNOVpOOGdpa2U2WGsxd0xGQ0xMSklIWmFWYUJWSDgtOFNsRGRBblR5bzZQVGN2d1VvOC1mUUd4RF9BdFBkVFNrMHRTM1FfbVZTTENUSjh3QUtkQVozdw?oc=5",
+      "publisher": "WKMG",
       "published": "2026-11-20",
-      "discovery": "Gaming reports"
+      "discovery": "Jason and Lucia"
     },
     {
       "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
@@ -256,6 +249,13 @@
       "discovery": "Jason and Lucia"
     },
     {
+      "title": "GTA 6 censors nudity for some gamers as Jason and Lucia steamy shower scene goes platinum - GAMINGbible",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJjbGhxWURkQjVkMGFkZnpkVGtFN0pQVGhzaDhfVkUwTmtBRDVPcjNnRGM3NGc0aEJkZktQakhZWWFmTUFFdjlwS3pxY3VLRk1tVkVSb1VDZ1psOHJjdjQzRGFaRnFnaGlGUXQ1VkIwamlKVXFhM2M5WkxVVG0yUGNZSGh2TDU4UVNYWHZaZkdka0pWTHc0RW5ad0MwblhEYmlv?oc=5",
+      "publisher": "GAMINGbible",
+      "published": "2026-11-19",
+      "discovery": "Jason and Lucia"
+    },
+    {
       "title": "GTA 6 game reviews are in: Is it worth the wait? - Esports.gg",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4MGtEekoxNmxYZ3FGZXJZUlNqb3ZHemE0VThkREdEY0lmelFLeFhOY05KZ0hRLXF5R1dubHNQYmx0ZHo2Unc0YXhidE1rLUZ0blBRZ2o5bmo1QzJKRGVJSENZVktwT05VWktxVzkwYzJEdW1uLXI5aTJITQ?oc=5",
       "publisher": "Esports.gg",
@@ -273,6 +273,13 @@
       "title": "'GTA 6' Sets Metacritic All-Time Record As First Reviews Finally Detail Rockstar's Masterpiece - MovieWeb",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Yb3FVNWN2N196NkxpN2ZXNDB0Xzl1MlJkS0EzRm5udmlZOEhkbU1UdTROeGh5NmUzZHRSejYyM3NaSWo2dGprM0EwZXVyOVMtdXpGRQ?oc=5",
       "publisher": "MovieWeb",
+      "published": "2026-11-18",
+      "discovery": "Gaming reports"
+    },
+    {
+      "title": "GTA 6 Review Scores Roundup: Every Rating as Metacritic Hits 99 - The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjYyQ3M1LUYtTUlJdTRzc0ZadEdUTGZZdWQxZl80aHR0dFpFT1dMc0VyZjRWQl9zRWtHM3FyUHFaQVA2RFc2Vl9Dc0ZOa1djRHpvdTVTWjhVNllqcVJXa3RRdnpxcC1JYnBZRm9oRXpic3R0cmZCc1l6UEZIWGFiUGFySjg2a3BFdHF1Yk1JZFBnUEYyRXlLZ0NPVEk?oc=5",
+      "publisher": "The Mac Observer",
       "published": "2026-11-18",
       "discovery": "Gaming reports"
     },
