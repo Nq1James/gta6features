@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:08:33+00:00",
+  "updated": "2027-01-01T19:58:15+00:00",
   "mode": "source-monitoring",
   "updates": [
     {
@@ -18,15 +18,6 @@
       "status": "reported",
       "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUVfTVAyTWFxVVR4WWFIbVJ2RlVuaElvcTREdmRKZlB5M09CY0NHdU1sTm1SYk5UVnVwS2VGeWJHU19rYklQbVNEck9uUGpjbGUtNTFyRXlmeXBuMXUyN0c1eUh1ZzhjRUJuZ0dmeGdKNEZTaThROTFZOURWN1hRUEFCNmhpZHhMWGhmd3ZOVXNSZTExWUZXX243b3R0WEtPMExScU5TQ1M2ZUt2bm5kbVRpTVA?oc=5",
       "source_title": "The Tab: Specific decisions you make in GTA VI have consequences for the story… and the ending - The Tab",
-      "published": "2026-11-26"
-    },
-    {
-      "topic": "story",
-      "title": "GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
-      "summary": "Headline reported by nss g-club: GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
-      "status": "reported",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFgyVVRVZEpjNGxNU0FvYXQtN0lNd1RTZnY5Q05HR0VMaEpORUZtcEo1VF9DRlA2TXcycUFmRzRCQWxCcU13YWprdGdES1pWekNZc0dValFtaFJVYlA5VTJGdlZtSzVTWTkwcUgxM2dtbnpla2hGUFMtRmN0RnB5LTFKaEtCVTc0eHAyWkxEY3hmZldzak9zS2pDYzB4LTg?oc=5",
-      "source_title": "nss g-club: GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
       "published": "2026-11-26"
     },
     {
@@ -55,6 +46,15 @@
       "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX240WFAwaHF5cGxWOUdDVERZeXZmVUhETHhlNWwzd0JPNlk4aXpQNlNOR0ZHMHJXQ0p4dVBqeGgxTTBDSzFHMTI2R0o3RTdJbEFxY3l0c2owRng0U0dMWjlFelB5Yy1EX295WW4yQU43R0tMM09IdEQtNjdIUl8xTU5uc3JXZmpyMW14Rw?oc=5",
       "source_title": "TechSpot: Grand Theft Auto VI makes nearly $4 billion on day one, biggest launch in entertainment history - TechSpot",
       "published": "2026-11-21"
+    },
+    {
+      "topic": "story",
+      "title": "GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your",
+      "summary": "Headline reported by WKMG: GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your Weekend Plans - WKMG",
+      "status": "reported",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRlSXR0eUo1TnJQSDc5dThnVUVKbE5jWnBjN0s4STJBampBNUl2MHh2VTVaN2hQd0NGNmZROVlrY2k1c3RKekdrSG1MNDJOcTNTVUgxRHYyYU9SV25wamctQy1NS2lvQTdWLWNZczV6bFdyXzRNM2hidHBmMEhQWVZ0Rm9kZXRyNFBJeE91anJNOVpOOGdpa2U2WGsxd0xGQ0xMSklIWmFWYUJWSDgtOFNsRGRBblR5bzZQVGN2d1VvOC1mUUd4RF9BdFBkVFNrMHRTM1FfbVZTTENUSjh3QUtkQVozdw?oc=5",
+      "source_title": "WKMG: GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your Weekend Plans - WKMG",
+      "published": "2026-11-20"
     },
     {
       "topic": "world",
@@ -113,6 +113,21 @@
   ],
   "sources": [
     {
+      "title": "Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQNmcyWWJZbGtvX3o1ZW1TXzV2X2RnNFd6UmI5UUtNUzhwWWdfaG5NMnhSVTdpRThPUDRBNFhGYndQUmZLa2dhZ0tGRmhWSzBkdzA1UXhLY3JQamlxdTZKRk8tTm1veUNBQlpiU3RRaGRsVGNzNlY2VTVPN04waWZ6VDF3ZTNWQmZiNmZ0WWlNTW94cktPMGdOdlVLS0RjRk1VRWJlanVJcGsxSU9NS0JCS3RqSGR5endJU0hkRTNxcmVUaFRBcWFSOTNicXBkZS0wVWx0dEM0X0pfMm0tcWFRajMxd3BRLUVXMmE2bDloV3BWMk5kQ0JUZC1neFRXenFDMnAyY3lHdHV1ejBVYzdSa2xiQ0JfX2JRcF9idDh0aktIaVUtbnlRZ0MzR28zRElTaHRSVW1BTGFiNnl2YkhlcHZjdmk4RDlxMFAya2RqMVFhV0xLSV9xcUZZZ2NpUGRvLThWb1lsLWdLOU5LUXYwVVN3ak1aWTFiMmZrT1RHRW1vVjhx?oc=5",
+      "publisher": "Rockstar Games",
+      "published": "2027-01-01",
+      "discovery": "Rockstar site search",
+      "publisher_url": "https://www.rockstargames.com"
+    },
+    {
+      "title": "GTA 6: 99 Metascore vs 5.6 User Score on Metacritic - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYTViamQzR3VvNFhxTkxjekJGX1ZadTV2eERqREJVaTJLblEtcFpDeHRvNl9WcjJGNEVKODVZYXpOWHc2d3Y0QnliclFTV0I5d1R4eTg0QjdmaFVrbzN4dVpHWlI4Q2I0Y3ZmTWpLeno5VmJZUm1fTQ?oc=5",
+      "publisher": "shattered.io",
+      "published": "2026-12-30",
+      "discovery": "Gaming reports"
+    },
+    {
       "title": "Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic - RockstarINTEL",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUVNQjJCQVVncU1DdDhpaTd2QWpXVENTdTBVZ01LRUJmZEp5LWVYdmJvN29EWWU2SHZLVFBJYjNmcUhoSGUwTXNBY1RYX2xya2JQWmdDQUNTYndnYXBEZDlTVkdMWENGRk1vYkVDSzEtX1k2Rm03LVVaYmFXbTNGOVp1dHNELXhvcTNUbXVR?oc=5",
       "publisher": "RockstarINTEL",
@@ -120,12 +135,12 @@
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXNlYUM5MlY2cE42dGVWR2ZuSnJmNER0YjJ0MVZGTGJuNmF5Ykg5bDNPcHhOU296RUNpNFgyR3NGNzYxWHJ1UW9Kd1IyNWFsbXc4OVdmUmJxYXRFamN1ZVktV1RyT3NybWVaRWFRWWpBcjRpVEMwVWFpQ2VYcUtUbmFEVHpRS1JBUkxkRHJxS2h4V2xMcHdDNlBmaWFZcjBkbTRIdVNKZkxXRWw3OXZ5X001R2s2UQ?oc=5",
+      "title": "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S) - Rockstar Games",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU3ltQkl4bXA2RjJlR05fa0Q0OWJkYU1tR0hJVjdyT0NwaEhJa1lhMzMtTjNjME5qZG5zWjRHcjY2SmZoWldNWjA5R3oteDVRQUlFS04xeGJFb0dRUlNBeEdYdGVab19GZThKbTF5TlRMbEo1S2JpZWlZZjhuVVhmMDlfc2d2VUlGSnZjbjdUNThkdDU3VjBhQ0VrWlktUlVRcTFEeC1sUnVDRlpiaFFxSkd3RzI1blRiZGt6MUlYX01Fems?oc=5",
       "publisher": "Rockstar Games",
-      "published": "2026-12-11",
+      "published": "2026-12-08",
       "discovery": "Rockstar site search",
-      "publisher_url": "https://www.rockstargames.com"
+      "publisher_url": "https://support.rockstargames.com"
     },
     {
       "title": "GTA 6 romance isn’t cheating, but highlights a common issue in real relationships - The Conversation",
@@ -140,20 +155,6 @@
       "publisher": "The Tab",
       "published": "2026-11-26",
       "discovery": "Jason and Lucia"
-    },
-    {
-      "title": "GTA VI and relationship dynamics: the Jason and Lucia debate - nss g-club",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFgyVVRVZEpjNGxNU0FvYXQtN0lNd1RTZnY5Q05HR0VMaEpORUZtcEo1VF9DRlA2TXcycUFmRzRCQWxCcU13YWprdGdES1pWekNZc0dValFtaFJVYlA5VTJGdlZtSzVTWTkwcUgxM2dtbnpla2hGUFMtRmN0RnB5LTFKaEtCVTc0eHAyWkxEY3hmZldzak9zS2pDYzB4LTg?oc=5",
-      "publisher": "nss g-club",
-      "published": "2026-11-26",
-      "discovery": "Jason and Lucia"
-    },
-    {
-      "title": "GTA 6: 99 Metascore vs 5.6 User Score on Metacritic - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jYTViamQzR3VvNFhxTkxjekJGX1ZadTV2eERqREJVaTJLblEtcFpDeHRvNl9WcjJGNEVKODVZYXpOWHc2d3Y0QnliclFTV0I5d1R4eTg0QjdmaFVrbzN4dVpHWlI4Q2I0Y3ZmTWpLeno5VmJZUm1fTQ?oc=5",
-      "publisher": "shattered.io",
-      "published": "2026-11-25",
-      "discovery": "Gaming reports"
     },
     {
       "title": "Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over - PCMag",
@@ -184,16 +185,16 @@
       "discovery": "Gaming reports"
     },
     {
-      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamJWU2d4ckpIUnJ1M1pZTnpWWDRQTjhsdFA0NDYwQnNrd0NmekdtVVg3OTM0Vkp2UUZUQXg1WGpZSEdEUVpyejNSLVZiQ3V5VmkxU3NsOHdlQ1oyLUZ0VjFYUGxCT1NKTDFvR1pwZHV3b1AtZ3RYenVpV3EtMzVLaGNPMTk2elhLVkk2enZEWTQ2cGRFc3J0UkdsX2dSeUJTRkJmWkV0MndEOUtOZUpzZkwzUm9sWkZBcDBUUnhIV3E4bl850gHSAUFVX3lxTE5rWWt0YUtMT0h0eXcybmFtUTV3VXY0QldwSlJrZTVYc1JLSWs4UFZhUWw5ZU5GY0FpZFFzNU1CQmZ2MEdSTW1nVHFILWcyZUVlNVFKNmNGQTZtTlZuWE90VUc0eTZrWkRmdWNYQTM3QXNJYl8zdFdONmJBek9YbUpXMzBqTG5pMk8tQ3dHTVl0QkhsY2FJM0ZucDZHUE1QZ1BBblFZQ3daVUJyUEQzZGdzZ0lkbkFhOEV1UUc4QnJmVnVjWmhpZDdZQm1WWFpDanR3dw?oc=5",
-      "publisher": "IndulgExpress",
+      "title": "GTA 6 Is Finally Here — and It’s Already Threatening Relationships, Productivity, and Your Weekend Plans - WKMG",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRFRlSXR0eUo1TnJQSDc5dThnVUVKbE5jWnBjN0s4STJBampBNUl2MHh2VTVaN2hQd0NGNmZROVlrY2k1c3RKekdrSG1MNDJOcTNTVUgxRHYyYU9SV25wamctQy1NS2lvQTdWLWNZczV6bFdyXzRNM2hidHBmMEhQWVZ0Rm9kZXRyNFBJeE91anJNOVpOOGdpa2U2WGsxd0xGQ0xMSklIWmFWYUJWSDgtOFNsRGRBblR5bzZQVGN2d1VvOC1mUUd4RF9BdFBkVFNrMHRTM1FfbVZTTENUSjh3QUtkQVozdw?oc=5",
+      "publisher": "WKMG",
       "published": "2026-11-20",
       "discovery": "Jason and Lucia"
     },
     {
-      "title": "GTA 6 Players Complain About Running Errands and Building Furniture Instead of Committing Crimes - www.techtimes.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmpwcTJrUExRNWFrcWhDeTJrSGJlMDVfQmRjWDNVb0tYVzVxaDR1NlU2X09BczZZVWtpby1LVElNRnhRM3hFOHlmZnIxdHhFVFRqdWN4dG1TcVhyWWtZczBhMHZBNmRLOFFaZ1BwNktyVzBudFQyQXNPZUowZkcydTROaHAwYWVxU3hMVkUtNEMxX0xlZ1I5WUVB?oc=5",
-      "publisher": "www.techtimes.co.uk",
+      "title": "GTA VI: 5 reasons why fans are loving Rockstar’s new open-world game - IndulgExpress",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNamJWU2d4ckpIUnJ1M1pZTnpWWDRQTjhsdFA0NDYwQnNrd0NmekdtVVg3OTM0Vkp2UUZUQXg1WGpZSEdEUVpyejNSLVZiQ3V5VmkxU3NsOHdlQ1oyLUZ0VjFYUGxCT1NKTDFvR1pwZHV3b1AtZ3RYenVpV3EtMzVLaGNPMTk2elhLVkk2enZEWTQ2cGRFc3J0UkdsX2dSeUJTRkJmWkV0MndEOUtOZUpzZkwzUm9sWkZBcDBUUnhIV3E4bl850gHSAUFVX3lxTE5rWWt0YUtMT0h0eXcybmFtUTV3VXY0QldwSlJrZTVYc1JLSWs4UFZhUWw5ZU5GY0FpZFFzNU1CQmZ2MEdSTW1nVHFILWcyZUVlNVFKNmNGQTZtTlZuWE90VUc0eTZrWkRmdWNYQTM3QXNJYl8zdFdONmJBek9YbUpXMzBqTG5pMk8tQ3dHTVl0QkhsY2FJM0ZucDZHUE1QZ1BBblFZQ3daVUJyUEQzZGdzZ0lkbkFhOEV1UUc4QnJmVnVjWmhpZDdZQm1WWFpDanR3dw?oc=5",
+      "publisher": "IndulgExpress",
       "published": "2026-11-20",
       "discovery": "Jason and Lucia"
     },
